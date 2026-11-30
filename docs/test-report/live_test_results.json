@@ -1,0 +1,504 @@
+{
+  "passed": 98,
+  "total": 98,
+  "results": [
+    {
+      "test": "health 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "health body",
+      "pass": true,
+      "detail": "{'data': {'status': 'ok'}}"
+    },
+    {
+      "test": "health no-store",
+      "pass": true,
+      "detail": "no-store"
+    },
+    {
+      "test": "meta 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "meta total_records=194",
+      "pass": true,
+      "detail": "194"
+    },
+    {
+      "test": "meta eligible_records=176",
+      "pass": true,
+      "detail": "176"
+    },
+    {
+      "test": "meta source",
+      "pass": true,
+      "detail": "WorldCafeMap"
+    },
+    {
+      "test": "meta last_extracted_at",
+      "pass": true,
+      "detail": "2026-11-23T02:44:23+07:00"
+    },
+    {
+      "test": "meta cache public",
+      "pass": true,
+      "detail": "public, max-age=300"
+    },
+    {
+      "test": "list 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "list pagination defaults",
+      "pass": true,
+      "detail": "{'page': 1, 'limit': 20, 'total': 176, 'total_pages': 9}"
+    },
+    {
+      "test": "list 20 items",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "test": "list projection keys",
+      "pass": true,
+      "detail": "['amenities', 'district', 'id', 'image_url', 'location', 'name', 'neighborhood', 'rating', 'specialty_coffee', 'venue_type']"
+    },
+    {
+      "test": "list no internal leak",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "list name asc default",
+      "pass": true,
+      "detail": "['+62 Coffee & Space', '1/15 Coffe Menteng', 'Aming Coffee']"
+    },
+    {
+      "test": "pagination full traversal unique",
+      "pass": true,
+      "detail": "pages=9 unique=176 total=176"
+    },
+    {
+      "test": "pagination beyond end empty",
+      "pass": true,
+      "detail": "{'page': 99, 'limit': 20, 'total': 176, 'total_pages': 9}"
+    },
+    {
+      "test": "detail 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "detail id",
+      "pass": true,
+      "detail": "jkt-000001"
+    },
+    {
+      "test": "detail top keys",
+      "pass": true,
+      "detail": "['amenities', 'classification', 'coffee_profile', 'contact', 'customer_insights', 'geographic_context', 'id', 'identity', 'images', 'location', 'opening_hours', 'rating', 'source']"
+    },
+    {
+      "test": "detail no _extras",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "detail source stripped",
+      "pass": true,
+      "detail": "['extracted_at', 'profile_url', 'provider', 'source_last_updated']"
+    },
+    {
+      "test": "detail classification stripped",
+      "pass": true,
+      "detail": "['coffee_relevance', 'verification_status']"
+    },
+    {
+      "test": "detail images validated",
+      "pass": true,
+      "detail": "['https://img.worldcafemap.com/venues/1858187/f2d1f7c4b683500c.png']"
+    },
+    {
+      "test": "detail null preserved",
+      "pass": true,
+      "detail": "None"
+    },
+    {
+      "test": "detail empty hours preserved",
+      "pass": true,
+      "detail": "{}"
+    },
+    {
+      "test": "detail similar resolved refs",
+      "pass": true,
+      "detail": "4 resolved"
+    },
+    {
+      "test": "detail similar unresolved isolated",
+      "pass": true,
+      "detail": "0 unresolved"
+    },
+    {
+      "test": "detail cache long",
+      "pass": true,
+      "detail": "public, max-age=3600"
+    },
+    {
+      "test": "similar 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "similar non-empty",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "test": "similar no self",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "similar deduped",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "test": "similar no recursion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "similar projection keys",
+      "pass": true,
+      "detail": "['district', 'id', 'image_url', 'name', 'neighborhood', 'rating', 'specialty_coffee', 'venue_type']"
+    },
+    {
+      "test": "search case+trim equal",
+      "pass": true,
+      "detail": "{'page': 1, 'limit': 20, 'total': 1, 'total_pages': 1}"
+    },
+    {
+      "test": "search multi-token",
+      "pass": true,
+      "detail": "{'page': 1, 'limit': 20, 'total': 10, 'total_pages': 1}"
+    },
+    {
+      "test": "search no match empty",
+      "pass": true,
+      "detail": "{'page': 1, 'limit': 20, 'total': 0, 'total_pages': 0}"
+    },
+    {
+      "test": "filter specialty count 12",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "test": "filter specialty all true",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "filter district 9",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "test": "filter district alias equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "filter amenity slug",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "test": "filter amenity label==slug",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "filter amenity AND",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "filter has_rating false 140",
+      "pass": true,
+      "detail": "140"
+    },
+    {
+      "test": "filter has_rating nulls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "filter min_rating+reviews",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "filter venue_type 72",
+      "pass": true,
+      "detail": "72"
+    },
+    {
+      "test": "filter neighborhood 2",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "test": "filter category 104",
+      "pass": true,
+      "detail": "104"
+    },
+    {
+      "test": "sort rating desc",
+      "pass": true,
+      "detail": "nonnull=36 nulls=64"
+    },
+    {
+      "test": "sort rating asc",
+      "pass": true,
+      "detail": "nonnull=36 nulls=64"
+    },
+    {
+      "test": "sort review_count desc",
+      "pass": true,
+      "detail": "[9431, 7025, 5844]"
+    },
+    {
+      "test": "sort name desc 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "bbox 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "bbox in range",
+      "pass": true,
+      "detail": "{'page': 1, 'limit': 100, 'total': 24, 'total_pages': 1}"
+    },
+    {
+      "test": "radius 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "radius within",
+      "pass": true,
+      "detail": "[0, 0.2, 0.24, 0.25, 0.25]"
+    },
+    {
+      "test": "radius sorted asc",
+      "pass": true,
+      "detail": "[0, 0.2, 0.24, 0.25, 0.25]"
+    },
+    {
+      "test": "radius has distance_km",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "insights 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "insights total 176",
+      "pass": true,
+      "detail": "176"
+    },
+    {
+      "test": "insights specialty 12",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "test": "insights venue types",
+      "pass": true,
+      "detail": "{'Cafes & Coffee Shops': 72, 'Coffee Shops': 104}"
+    },
+    {
+      "test": "insights rated/unrated",
+      "pass": true,
+      "detail": "{'rated_venues': 36, 'unrated_venues': 140, 'average_rating': 4.62, 'total_reviews': 59783, 'rating_distribution': {'1': 0, '2': 0, '3': 0, '4': 34, '5': 2}}"
+    },
+    {
+      "test": "insights no fabricated district",
+      "pass": true,
+      "detail": "['Kecamatan Menteng', 'Kecamatan Kebayoran Baru', 'Kecamatan Taman Sari']"
+    },
+    {
+      "test": "insights coords",
+      "pass": true,
+      "detail": "{'venues_with_coordinates': 176, 'venues_without_coordinates': 0}"
+    },
+    {
+      "test": "insights amenity no double count",
+      "pass": true,
+      "detail": "63"
+    },
+    {
+      "test": "error /shops?page=0",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_PAGINATION', 'message': \"Parameter 'page' must be an integer greater than or equal to 1.\"}}"
+    },
+    {
+      "test": "error /shops?limit=101",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_PAGINATION', 'message': \"Parameter 'limit' must be an integer between 1 and 100.\"}}"
+    },
+    {
+      "test": "error /shops?page=abc",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_PAGINATION', 'message': \"Parameter 'page' must be an integer greater than or equal to 1.\"}}"
+    },
+    {
+      "test": "error /shops?limit=0",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_PAGINATION', 'message': \"Parameter 'limit' must be an integer between 1 and 100.\"}}"
+    },
+    {
+      "test": "error /shops?specialty_coffee=yes",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Parameter 'specialty_coffee' must be 'true' or 'false'.\"}}"
+    },
+    {
+      "test": "error /shops?min_rating=5.5",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Parameter 'min_rating' must be a number between 0 and 5.\"}}"
+    },
+    {
+      "test": "error /shops?min_rating=-1",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Parameter 'min_rating' must be a number between 0 and 5.\"}}"
+    },
+    {
+      "test": "error /shops?min_reviews=-5",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Parameter 'min_reviews' must be a non-negative integer.\"}}"
+    },
+    {
+      "test": "error /shops?sort=popularity",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Parameter 'sort' must be one of: name, rating, review_count, distance.\"}}"
+    },
+    {
+      "test": "error /shops?order=sideways",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Parameter 'order' must be 'asc' or 'desc'.\"}}"
+    },
+    {
+      "test": "error /shops?sort=distance",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Sorting by 'distance' requires lat, lng, and radius_km parameters.\"}}"
+    },
+    {
+      "test": "error /shops?north=-6.15&south=-6.25",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_COORDINATES', 'message': 'Bounding box filtering requires all four parameters: north, south, east, and west.'}}"
+    },
+    {
+      "test": "error /shops?north=-6.25&south=-6.15&east=106.9&west=106.8",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_COORDINATES', 'message': \"Bounding box parameter 'south' must be less than or equal to 'north'.\"}}"
+    },
+    {
+      "test": "error /shops?lat=-6.2&lng=106.8&radius_km=-1",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_COORDINATES', 'message': \"Parameter 'radius_km' must be a number greater than 0 and at most 200.\"}}"
+    },
+    {
+      "test": "error /shops?lat=999&lng=106.8&radius_km=1",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_COORDINATES', 'message': \"Parameters 'lat' and 'lng' must be valid geographic coordinates.\"}}"
+    },
+    {
+      "test": "error /shops?lat=-6.2&lng=106.8&radius_km=500",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_COORDINATES', 'message': \"Parameter 'radius_km' must be a number greater than 0 and at most 200.\"}}"
+    },
+    {
+      "test": "error /shops?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "pass": true,
+      "detail": "400 {'error': {'code': 'INVALID_QUERY', 'message': \"Parameter 'q' must be at most 200 characters.\"}}"
+    },
+    {
+      "test": "error /shops/jkt-999999",
+      "pass": true,
+      "detail": "404 {'error': {'code': 'VENUE_NOT_FOUND', 'message': 'The requested coffee shop could not be found.'}}"
+    },
+    {
+      "test": "error /shops/jkt-999999/similar",
+      "pass": true,
+      "detail": "404 {'error': {'code': 'VENUE_NOT_FOUND', 'message': 'The requested coffee shop could not be found.'}}"
+    },
+    {
+      "test": "error /unknown",
+      "pass": true,
+      "detail": "404 {'error': {'code': 'ROUTE_NOT_FOUND', 'message': 'The requested endpoint does not exist.'}}"
+    },
+    {
+      "test": "error /data/normalized/jakarta-coffee-shops.json",
+      "pass": true,
+      "detail": "404 {'error': {'code': 'ROUTE_NOT_FOUND', 'message': 'The requested endpoint does not exist.'}}"
+    },
+    {
+      "test": "POST /shops status",
+      "pass": true,
+      "detail": "404 -> ROUTE_NOT_FOUND"
+    },
+    {
+      "test": "HEAD /health",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "CORS disabled by default",
+      "pass": true,
+      "detail": "None"
+    },
+    {
+      "test": "no x-powered-by",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "nosniff header",
+      "pass": true,
+      "detail": "nosniff"
+    },
+    {
+      "test": "latency summary",
+      "pass": true,
+      "detail": "{\"/shops?limit=100\": 155.6, \"/shops?q=coffee&sort=rating&order=desc\": 187.6, \"/shops/jkt-000001\": 176.1, \"/shops/jkt-000001/similar\": 144.9, \"/insights\": 168.3, \"/meta\": 155.1}"
+    },
+    {
+      "test": "all endpoints < 2000ms",
+      "pass": true,
+      "detail": "{\"/shops?limit=100\": 155.6, \"/shops?q=coffee&sort=rating&order=desc\": 187.6, \"/shops/jkt-000001\": 176.1, \"/shops/jkt-000001/similar\": 144.9, \"/insights\": 168.3, \"/meta\": 155.1}"
+    },
+    {
+      "test": "avg latency ms (cold incl.)",
+      "pass": true,
+      "detail": "164.6"
+    }
+  ],
+  "perf": {
+    "/shops?limit=100": 155.6,
+    "/shops?q=coffee&sort=rating&order=desc": 187.6,
+    "/shops/jkt-000001": 176.1,
+    "/shops/jkt-000001/similar": 144.9,
+    "/insights": 168.3,
+    "/meta": 155.1
+  }
+}
