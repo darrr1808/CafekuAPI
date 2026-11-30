@@ -13,8 +13,8 @@ Read-only REST API for Jakarta Coffee Atlas built with **Node.js**, **Express.js
 - **Runtime:** Node.js (`>=20`)
 - **Framework:** Express 5 (`express`)
 - **Language:** TypeScript (`NodeNext` ESM)
-- **Validation:** Zod (`zod`)
-- **Testing:** Vitest + Supertest
+- **Validation:** Zod 4 (`zod`)
+- **Testing:** Vitest 5 + Supertest (`0` known vulnerabilities in `npm audit`)
 - **Linting:** ESLint 9 + `typescript-eslint`
 - **Deployment Target:** Vercel Serverless Functions (`api/index.ts` + `vercel.json`)
 
@@ -61,6 +61,8 @@ The repository root (`C:\Users\darre\jakarta-coffee-atlas`) is linked to the Ver
 
 - **Framework Preset:** `express`
 - **Root Directory:** `backend`
+- **Function Region:** `sin1` (Singapore) — closest to Jakarta; ~40% lower TTFB than `iad1`
+- **Node Version:** `26.x`
 - **Include source files outside of the Root Directory:** enabled (`sourceFilesOutsideRootDirectory: true`)
 - **Ignore rules:** root `.vercelignore` excludes `.venv/`, `data/raw/`, `data/reports/`, `data/state.db`, `docs/`, `pipeline/`, `recon/`, `backend/node_modules/`, `backend/dist/`, and `backend/tests/`
 - **Function bundling:** `backend/vercel.json` includes `../data/normalized/jakarta-coffee-shops.json` in `api/index.ts`
