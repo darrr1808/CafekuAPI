@@ -1,0 +1,609 @@
+[
+ {
+  "url": "https://worldcafemap.com/en/indonesia/jakarta/cafe-batavia",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://worldcafemap.com/#organization",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://worldcafemap.com/icon.svg"
+      },
+      "description": "The worldwide directory of coffee shops, cafés, roasteries and tea houses.",
+      "email": "hello@worldcafemap.com",
+      "contactPoint": {
+       "@type": "ContactPoint",
+       "contactType": "customer support",
+       "email": "hello@worldcafemap.com",
+       "url": "https://worldcafemap.com/en/contact"
+      }
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://worldcafemap.com/#website",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com/",
+      "inLanguage": [
+       "en",
+       "es",
+       "fr",
+       "de",
+       "it",
+       "pt"
+      ],
+      "publisher": {
+       "@id": "https://worldcafemap.com/#organization"
+      },
+      "potentialAction": {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://worldcafemap.com/en/search?q={search_term_string}"
+       },
+       "query-input": "required name=search_term_string"
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Cafe Batavia",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Jalan Pintu Besar Utara No.14, West Jakarta",
+     "postalCode": "11110",
+     "addressLocality": "Jakarta",
+     "addressCountry": "ID"
+    },
+    "url": "https://worldcafemap.com/en/indonesia/jakarta/cafe-batavia",
+    "telephone": "(021) 6915534",
+    "sameAs": [
+     "https://cafebatavia.com/",
+     "https://instagram.com/cafe_batavia"
+    ],
+    "servesCuisine": "Coffee",
+    "hasMenu": "https://cafebatavia.com/media/menu/rujak-kepiting-e.jpg",
+    "acceptsReservations": "http://wa.me/628111805246",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": -6.1344159,
+     "longitude": 106.812774
+    },
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": 4.5,
+     "reviewCount": 9431,
+     "bestRating": 5
+    },
+    "image": [
+     "https://img.worldcafemap.com/venues/1844381/5a732138dc5df826.jpg",
+     "https://img.worldcafemap.com/venues/1844381/de28315d1760c169.jpg",
+     "https://img.worldcafemap.com/venues/1844381/e4e1b18f569c847a.jpg",
+     "https://img.worldcafemap.com/venues/1844381/8c1eb828eb712a6b.jpg",
+     "https://img.worldcafemap.com/venues/1844381/8345d825072af76a.jpg",
+     "https://img.worldcafemap.com/venues/1844381/792625aae55fce9b.jpg",
+     "https://img.worldcafemap.com/venues/1844381/16c1d71ec846b953.jpg",
+     "https://img.worldcafemap.com/venues/1844381/a54b9e7ca1c275b1.jpg",
+     "https://img.worldcafemap.com/venues/1844381/f1825cabaa0c35c2.jpg"
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://worldcafemap.com/en"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indonesia",
+      "item": "https://worldcafemap.com/en/indonesia"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Jakarta",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Cafes & Coffee Shops",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/cafes"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Cafe Batavia",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/cafe-batavia"
+     }
+    ]
+   }
+  ],
+  "venue_keys": null
+ },
+ {
+  "url": "https://worldcafemap.com/en/indonesia/jakarta/djakarta-kafe",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://worldcafemap.com/#organization",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://worldcafemap.com/icon.svg"
+      },
+      "description": "The worldwide directory of coffee shops, cafés, roasteries and tea houses.",
+      "email": "hello@worldcafemap.com",
+      "contactPoint": {
+       "@type": "ContactPoint",
+       "contactType": "customer support",
+       "email": "hello@worldcafemap.com",
+       "url": "https://worldcafemap.com/en/contact"
+      }
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://worldcafemap.com/#website",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com/",
+      "inLanguage": [
+       "en",
+       "es",
+       "fr",
+       "de",
+       "it",
+       "pt"
+      ],
+      "publisher": {
+       "@id": "https://worldcafemap.com/#organization"
+      },
+      "potentialAction": {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://worldcafemap.com/en/search?q={search_term_string}"
+       },
+       "query-input": "required name=search_term_string"
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Djakarta Kafe",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Gedung Djakarta Theatre, Jl. M.H. Thamrin No.9, RT.2/RW.1, Kb. Sirih, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10340, Indonesia",
+     "postalCode": "10340",
+     "addressLocality": "Jakarta",
+     "addressCountry": "ID"
+    },
+    "url": "https://worldcafemap.com/en/indonesia/jakarta/djakarta-kafe",
+    "telephone": "+62 812-8500-4309",
+    "sameAs": [
+     "https://djakartacafe.shop/",
+     "https://instagram.com/djakartacafe"
+    ],
+    "servesCuisine": "Coffee",
+    "hasMenu": "https://djakartacafe.shop/menu",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": -6.1865817,
+     "longitude": 106.8239871
+    },
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": 4.2,
+     "reviewCount": 1794,
+     "bestRating": 5
+    },
+    "image": [
+     "https://img.worldcafemap.com/venues/3141890/505c03e55b861f03.jpg",
+     "https://img.worldcafemap.com/venues/3141890/9295afdae06f0d02.jpg",
+     "https://img.worldcafemap.com/venues/3141890/e88dc3489a9f6a8d.jpg",
+     "https://img.worldcafemap.com/venues/3141890/bcfd6a0d485c6d37.png"
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://worldcafemap.com/en"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indonesia",
+      "item": "https://worldcafemap.com/en/indonesia"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Jakarta",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Cafes & Coffee Shops",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/cafes"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Djakarta Kafe",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/djakarta-kafe"
+     }
+    ]
+   }
+  ],
+  "venue_keys": null
+ },
+ {
+  "url": "https://worldcafemap.com/en/indonesia/jakarta/giyanti-coffee-roastery",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://worldcafemap.com/#organization",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://worldcafemap.com/icon.svg"
+      },
+      "description": "The worldwide directory of coffee shops, cafés, roasteries and tea houses.",
+      "email": "hello@worldcafemap.com",
+      "contactPoint": {
+       "@type": "ContactPoint",
+       "contactType": "customer support",
+       "email": "hello@worldcafemap.com",
+       "url": "https://worldcafemap.com/en/contact"
+      }
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://worldcafemap.com/#website",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com/",
+      "inLanguage": [
+       "en",
+       "es",
+       "fr",
+       "de",
+       "it",
+       "pt"
+      ],
+      "publisher": {
+       "@id": "https://worldcafemap.com/#organization"
+      },
+      "potentialAction": {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://worldcafemap.com/en/search?q={search_term_string}"
+       },
+       "query-input": "required name=search_term_string"
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Giyanti Coffee Roastery",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Jl. Surabaya No.20, RT.15/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10310",
+     "postalCode": "10310",
+     "addressLocality": "Jakarta",
+     "addressCountry": "ID"
+    },
+    "url": "https://worldcafemap.com/en/indonesia/jakarta/giyanti-coffee-roastery",
+    "telephone": "(021) 31923698",
+    "sameAs": [
+     "http://www.giyanticoffeeroastery.com/"
+    ],
+    "servesCuisine": "Coffee",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": -6.1988778,
+     "longitude": 106.8394721
+    },
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": 4.6,
+     "reviewCount": 4318,
+     "bestRating": 5
+    },
+    "image": [
+     "https://img.worldcafemap.com/venues/3141891/f260d2ba7f67dfd0.jpg"
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://worldcafemap.com/en"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indonesia",
+      "item": "https://worldcafemap.com/en/indonesia"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Jakarta",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Coffee Shops",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/coffee-shops"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Giyanti Coffee Roastery",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/giyanti-coffee-roastery"
+     }
+    ]
+   }
+  ],
+  "venue_keys": null
+ },
+ {
+  "url": "https://worldcafemap.com/en/indonesia/jakarta/biggby-coffee",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://worldcafemap.com/#organization",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://worldcafemap.com/icon.svg"
+      },
+      "description": "The worldwide directory of coffee shops, cafés, roasteries and tea houses.",
+      "email": "hello@worldcafemap.com",
+      "contactPoint": {
+       "@type": "ContactPoint",
+       "contactType": "customer support",
+       "email": "hello@worldcafemap.com",
+       "url": "https://worldcafemap.com/en/contact"
+      }
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://worldcafemap.com/#website",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com/",
+      "inLanguage": [
+       "en",
+       "es",
+       "fr",
+       "de",
+       "it",
+       "pt"
+      ],
+      "publisher": {
+       "@id": "https://worldcafemap.com/#organization"
+      },
+      "potentialAction": {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://worldcafemap.com/en/search?q={search_term_string}"
+       },
+       "query-input": "required name=search_term_string"
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Biggby Coffee",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "",
+     "addressLocality": "Jakarta",
+     "addressCountry": "ID"
+    },
+    "url": "https://worldcafemap.com/en/indonesia/jakarta/biggby-coffee",
+    "telephone": "+622129185190",
+    "sameAs": [
+     "https://www.biggby.co.id"
+    ],
+    "servesCuisine": "Coffee",
+    "brand": {
+     "@type": "Brand",
+     "name": "Biggby Coffee"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": -6.2122701,
+     "longitude": 106.8040043
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://worldcafemap.com/en"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indonesia",
+      "item": "https://worldcafemap.com/en/indonesia"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Jakarta",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Coffee Shops",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/coffee-shops"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Biggby Coffee",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/biggby-coffee"
+     }
+    ]
+   }
+  ],
+  "venue_keys": null
+ },
+ {
+  "url": "https://worldcafemap.com/en/indonesia/jakarta/way-of-evergreen",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://worldcafemap.com/#organization",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com",
+      "logo": {
+       "@type": "ImageObject",
+       "url": "https://worldcafemap.com/icon.svg"
+      },
+      "description": "The worldwide directory of coffee shops, cafés, roasteries and tea houses.",
+      "email": "hello@worldcafemap.com",
+      "contactPoint": {
+       "@type": "ContactPoint",
+       "contactType": "customer support",
+       "email": "hello@worldcafemap.com",
+       "url": "https://worldcafemap.com/en/contact"
+      }
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://worldcafemap.com/#website",
+      "name": "WorldCafeMap",
+      "url": "https://worldcafemap.com/",
+      "inLanguage": [
+       "en",
+       "es",
+       "fr",
+       "de",
+       "it",
+       "pt"
+      ],
+      "publisher": {
+       "@id": "https://worldcafemap.com/#organization"
+      },
+      "potentialAction": {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://worldcafemap.com/en/search?q={search_term_string}"
+       },
+       "query-input": "required name=search_term_string"
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Way of Evergreen",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "",
+     "addressLocality": "Jakarta",
+     "addressCountry": "ID"
+    },
+    "url": "https://worldcafemap.com/en/indonesia/jakarta/way-of-evergreen",
+    "sameAs": [],
+    "servesCuisine": "Coffee",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": -6.2194403,
+     "longitude": 106.8183587
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://worldcafemap.com/en"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indonesia",
+      "item": "https://worldcafemap.com/en/indonesia"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Jakarta",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Cafes & Coffee Shops",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/cafes"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Way of Evergreen",
+      "item": "https://worldcafemap.com/en/indonesia/jakarta/way-of-evergreen"
+     }
+    ]
+   }
+  ],
+  "venue_keys": null
+ }
+]

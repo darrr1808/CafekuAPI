@@ -1,0 +1,159 @@
+{
+ "identity": {
+  "name": "Maxx Coffee",
+  "brand_name": "Maxx Coffee",
+  "branch_name": null,
+  "venue_type": "Coffee Shops",
+  "categories": [
+   "Coffee",
+   "Coffee Shops"
+  ],
+  "specialty_coffee": false,
+  "chain": "Maxx Coffee",
+  "description": "Maxx Coffee is a Coffee Shop in Jakarta, Indonesia. Also offers takeaway.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": null,
+  "neighborhood": null,
+  "discovered_areas": [],
+  "address": "Kemang Village Lantai 3 – A1, Kemang, South Jakarta",
+  "postal_code": "12150",
+  "latitude": -6.2615974,
+  "longitude": 106.8125358,
+  "nearest_landmark": null,
+  "landmark_distance_m": null,
+  "walking_time_minutes": null
+ },
+ "contact": {
+  "phone": null,
+  "website": null,
+  "instagram": null,
+  "facebook": null,
+  "tiktok": null,
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": null,
+  "review_count": null,
+  "distribution": {
+   "5": null,
+   "4": null,
+   "3": null,
+   "2": null,
+   "1": null
+  },
+  "distribution_matches_total": null,
+  "percentile": null,
+  "comparison_group_size": null
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [],
+  "features": [
+   "takeaway"
+  ]
+ },
+ "amenities": [
+  "Takeaway"
+ ],
+ "opening_hours": {},
+ "customer_insights": {
+  "themes": [],
+  "busiest_day": null,
+  "busiest_period": null,
+  "quietest_day": null,
+  "quietest_period": null,
+  "popular_times": []
+ },
+ "geographic_context": {
+  "nearby_landmarks": [],
+  "nearby_specialty_coffee_shops": null,
+  "similar_venues": [
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-108537"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-108541"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-637703"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "relevant",
+  "verification_status": "verified",
+  "exclusion_reason": null
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/maxx-coffee",
+  "extracted_at": "2026-11-23T02:13:58+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.branch_name",
+   "location.district",
+   "location.neighborhood",
+   "location.nearest_landmark",
+   "location.landmark_distance_m",
+   "location.walking_time_minutes",
+   "contact.phone",
+   "contact.website",
+   "contact.instagram",
+   "contact.facebook",
+   "contact.tiktok",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.average",
+   "rating.review_count",
+   "rating.distribution.5",
+   "rating.distribution.4",
+   "rating.distribution.3",
+   "rating.distribution.2",
+   "rating.distribution.1",
+   "rating.distribution_matches_total",
+   "rating.percentile",
+   "rating.comparison_group_size",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "coffee_profile.roasting_information",
+   "customer_insights.themes",
+   "customer_insights.busiest_day",
+   "customer_insights.busiest_period",
+   "customer_insights.quietest_day",
+   "customer_insights.quietest_period",
+   "customer_insights.popular_times",
+   "geographic_context.nearby_landmarks",
+   "geographic_context.nearby_specialty_coffee_shops"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/coffee-shops",
+  "dietary_raw": [],
+  "customers_say": null,
+  "admin_city": "Jakarta Selatan",
+  "hours_note": null,
+  "listing_id": 1844904,
+  "images": []
+ }
+}

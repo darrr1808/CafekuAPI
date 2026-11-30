@@ -1,0 +1,27 @@
+{
+ "0.xml": {
+  "status": 200,
+  "total": 6138,
+  "jakarta": 0
+ },
+ "core-hubs.xml": {
+  "status": 200,
+  "total": 8676,
+  "jakarta": 1
+ },
+ "core-venues.xml": {
+  "status": 200,
+  "total": 40000,
+  "jakarta": 0
+ },
+ "core-venues-1.xml": {
+  "status": 200,
+  "total": 24674,
+  "jakarta": 4
+ },
+ "core-areas.xml": {
+  "status": 200,
+  "total": 699,
+  "jakarta": 0
+ }
+}

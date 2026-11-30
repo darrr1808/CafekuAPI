@@ -1,0 +1,1274 @@
+[
+ {
+  "id": "jkt-000011",
+  "name": "berbagai macam makanan",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/berbagai-macam-makanan",
+  "verification_status": "excluded",
+  "coffee_relevance": "excluded",
+  "exclusion_reason": "generic food listing without coffee identity",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 41
+ },
+ {
+  "id": "jkt-000032",
+  "name": "Circle K",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/circle-k",
+  "verification_status": "excluded",
+  "coffee_relevance": "excluded",
+  "exclusion_reason": "convenience store, not a coffee venue",
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 33
+ },
+ {
+  "id": "jkt-000006",
+  "name": "Astro Boba",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/astro-boba",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000027",
+  "name": "Chatime",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/chatime",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 36
+ },
+ {
+  "id": "jkt-000028",
+  "name": "Chatime",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/chatime-157167",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 38
+ },
+ {
+  "id": "jkt-000029",
+  "name": "Chatime",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/chatime-332841",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 32
+ },
+ {
+  "id": "jkt-000030",
+  "name": "Chatime",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/chatime-630845",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 38
+ },
+ {
+  "id": "jkt-000031",
+  "name": "Chatime - BINUS Syahdan",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/chatime-binus-syahdan",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000043",
+  "name": "Dum Dum Thai Drinks",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/dum-dum-thai-drinks",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000060",
+  "name": "Haus!",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/haus",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000061",
+  "name": "Haus!",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/haus-560046",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 38
+ },
+ {
+  "id": "jkt-000088",
+  "name": "Kung Fu Tea",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/kung-fu-tea",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 34
+ },
+ {
+  "id": "jkt-000101",
+  "name": "Menantea (Tanjung Duren)",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/menantea-tanjung-duren",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 38
+ },
+ {
+  "id": "jkt-000102",
+  "name": "Mixue",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/mixue-718276",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 34
+ },
+ {
+  "id": "jkt-000103",
+  "name": "Mixue Tebet",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/mixue-tebet",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000112",
+  "name": "Neighbor",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/neighbor",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000158",
+  "name": "Temoe Santai",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/temoe-santai",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000185",
+  "name": "WAH!",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/wah",
+  "verification_status": "needs_review",
+  "coffee_relevance": "needs_review",
+  "exclusion_reason": "listed under Tea Houses & Bubble Tea",
+  "duplicate_of": null,
+  "findings": [],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000001",
+  "name": "1/15 Coffe Menteng",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/1-15-coffe-menteng",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 19
+ },
+ {
+  "id": "jkt-000008",
+  "name": "Babah Koffie by Kawisari",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/babah-koffie-by-kawisari",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 41
+ },
+ {
+  "id": "jkt-000009",
+  "name": "BangiKopitiam",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/bangikopitiam",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000013",
+  "name": "Biggby Coffee",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/biggby-coffee",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 36
+ },
+ {
+  "id": "jkt-000017",
+  "name": "C for cupcake and coffee",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/c-for-cupcake-and-coffee",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 41
+ },
+ {
+  "id": "jkt-000021",
+  "name": "Caffe Bene",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/caffe-bene-778287",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000022",
+  "name": "Calf Coffee",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/calf-coffee",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000023",
+  "name": "Calf To Go",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/calf-to-go",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000025",
+  "name": "Cazwin Coffee and Ice Cream",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/cazwin-coffee-and-ice-cream",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000039",
+  "name": "Difabis Coffee And Tea",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/difabis-coffee-and-tea",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 23
+ },
+ {
+  "id": "jkt-000053",
+  "name": "Global Bakery",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/global-bakery",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 41
+ },
+ {
+  "id": "jkt-000055",
+  "name": "Gramasi Coffee",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/gramasi-coffee",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000059",
+  "name": "HARRIS Cafe",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/harris-cafe",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000063",
+  "name": "IKEA Café",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/ikea-cafe",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 33
+ },
+ {
+  "id": "jkt-000065",
+  "name": "Jakarta Coffee House",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/jakarta-coffee-house",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 18
+ },
+ {
+  "id": "jkt-000073",
+  "name": "Keep On",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/keep-on",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000078",
+  "name": "Kopi Kenangan Matraman",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/kopi-kenangan-matraman",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000082",
+  "name": "Kopi Nako",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/kopi-nako",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000087",
+  "name": "Kreasi Kopi Nusantara",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/kreasi-kopi-nusantara",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000093",
+  "name": "Lime Café & Bar",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/lime-cafe-and-bar",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000095",
+  "name": "Lugu Kopi",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/lugu-kopi",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000099",
+  "name": "mamamiel_kitchen",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/mamamiel-kitchen",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000105",
+  "name": "Mokka",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/mokka",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000113",
+  "name": "New Batavia Cafe",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/new-batavia-cafe",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "invalid_social_url",
+    "field": "contact.website",
+    "value": "https://newbataviacafe/",
+    "severity": "medium"
+   },
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 41
+ },
+ {
+  "id": "jkt-000114",
+  "name": "Nineteen Grams Coffee",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/nineteen-grams-coffee",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000115",
+  "name": "Nyeger' & Toast",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/nyeger-and-toast",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000116",
+  "name": "Oh La La Cafe",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/oh-la-la-cafe",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000117",
+  "name": "OldTown White Coffee",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/oldtown-white-coffee",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 36
+ },
+ {
+  "id": "jkt-000122",
+  "name": "Pom Pom Thai Tea Pakembangan - Palmerah",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/pom-pom-thai-tea-pakembangan-palmerah",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000124",
+  "name": "Pukul Satu Kopi",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/pukul-satu-kopi",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000128",
+  "name": "Roti Romi Rawa Belong",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/roti-romi-rawa-belong",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000129",
+  "name": "Rotiboy",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/rotiboy",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000140",
+  "name": "Starbucks",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-192486",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000143",
+  "name": "Starbucks",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-364822",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000145",
+  "name": "Starbucks",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-576388",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000146",
+  "name": "Starbucks",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-748326",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 36
+ },
+ {
+  "id": "jkt-000147",
+  "name": "Starbucks",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-775446",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 35
+ },
+ {
+  "id": "jkt-000154",
+  "name": "TamTam Thai Tea",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/tamtam-thai-tea",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000156",
+  "name": "Tanamera Coffee",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/tanamera-coffee",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 37
+ },
+ {
+  "id": "jkt-000157",
+  "name": "Tanoniha Coffee Shelter",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/tanoniha-coffee-shelter",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 38
+ },
+ {
+  "id": "jkt-000162",
+  "name": "The People's Cafe",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/the-people-s-cafe",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000168",
+  "name": "Toko Kopi TUKU - Blok M",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-blok-m",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 41
+ },
+ {
+  "id": "jkt-000169",
+  "name": "Toko Kopi TUKU - Cipete",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-cipete",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000171",
+  "name": "Toko Kopi TUKU - GBK Senayan",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-gbk-senayan",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000172",
+  "name": "Toko Kopi TUKU - JDC",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-jdc",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000173",
+  "name": "Toko Kopi TUKU - Kemang",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-kemang",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000174",
+  "name": "Toko Kopi TUKU - Kemanggisan",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-kemanggisan",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000176",
+  "name": "Toko Kopi TUKU - Pasar Santa",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-pasar-santa",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 41
+ },
+ {
+  "id": "jkt-000177",
+  "name": "Toko Kopi TUKU - Sabang",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-sabang",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000178",
+  "name": "Toko Kopi TUKU - SPBU bp Minangkabau",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-spbu-bp-minangkabau",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000179",
+  "name": "Toko Kopi TUKU - SPBU bp Simprug",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toko-kopi-tuku-spbu-bp-simprug",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 40
+ },
+ {
+  "id": "jkt-000183",
+  "name": "Vilo Gelato",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/vilo-gelato",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 34
+ },
+ {
+  "id": "jkt-000186",
+  "name": "Warkop Alpid",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/warkop-alpid",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000187",
+  "name": "Warkop Jeruk Purut",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/warkop-jeruk-purut",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000189",
+  "name": "Warkop Medan di Jakarta - Rawa Belong",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/warkop-medan-di-jakarta-rawa-belong",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 39
+ },
+ {
+  "id": "jkt-000191",
+  "name": "Warung Pancong",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/warung-pancong",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ },
+ {
+  "id": "jkt-000194",
+  "name": "Way of Evergreen",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/way-of-evergreen",
+  "verification_status": "verified",
+  "coffee_relevance": "relevant",
+  "exclusion_reason": null,
+  "duplicate_of": null,
+  "findings": [
+   {
+    "code": "missing_metadata",
+    "field": "location.address",
+    "value": null,
+    "severity": "low"
+   }
+  ],
+  "missing_fields_count": 42
+ }
+]

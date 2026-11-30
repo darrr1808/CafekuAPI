@@ -1,0 +1,175 @@
+{
+ "identity": {
+  "name": "Coffee Grounds JKT",
+  "brand_name": null,
+  "branch_name": null,
+  "venue_type": "Coffee Shops",
+  "categories": [
+   "Coffee",
+   "Coffee Shops"
+  ],
+  "specialty_coffee": false,
+  "chain": null,
+  "description": "Coffee Grounds JKT is a coffee shop located in Jakarta, Indonesia. The establishment provides wifi, outdoor seating, and takeaway services. It is open every day.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": "Kecamatan Tj. Priok",
+  "neighborhood": null,
+  "discovered_areas": [],
+  "address": "4A Jl. Sunter Karya Timur Raya No.4A, Sunter Agung, Kec. Tj. Priok, Jkt Utara, Daerah Khusus Ibukota Jakarta 14350, Jakarta Utara",
+  "postal_code": "14350",
+  "latitude": -6.1406513,
+  "longitude": 106.8720954,
+  "nearest_landmark": null,
+  "landmark_distance_m": null,
+  "walking_time_minutes": null
+ },
+ "contact": {
+  "phone": "+62 821 1297 8810",
+  "website": "https://ouiuikkguy.my.canva.site/coffeegrounds-jkt",
+  "instagram": "https://instagram.com/cafecege.jkt",
+  "facebook": null,
+  "tiktok": "https://tiktok.com/@coffeegrounds.jkt",
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": null,
+  "review_count": null,
+  "distribution": {
+   "5": null,
+   "4": null,
+   "3": null,
+   "2": null,
+   "1": null
+  },
+  "distribution_matches_total": null,
+  "percentile": null,
+  "comparison_group_size": null
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [],
+  "features": [
+   "wifi",
+   "outdoor_seating",
+   "takeaway"
+  ]
+ },
+ "amenities": [
+  "Free Wi-Fi",
+  "Outdoor seating",
+  "Takeaway"
+ ],
+ "opening_hours": {
+  "monday": "07:30-22:00",
+  "tuesday": "07:30-22:00",
+  "wednesday": "07:30-22:00",
+  "thursday": "07:30-22:00",
+  "friday": "07:30-22:00",
+  "saturday": "07:30-22:00",
+  "sunday": "07:30-22:00"
+ },
+ "customer_insights": {
+  "themes": [],
+  "busiest_day": null,
+  "busiest_period": null,
+  "quietest_day": null,
+  "quietest_period": null,
+  "popular_times": []
+ },
+ "geographic_context": {
+  "nearby_landmarks": [],
+  "nearby_specialty_coffee_shops": 0,
+  "similar_venues": [
+   {
+    "name": "Toodz House - Cipete",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toodz-house-cipete"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-108537"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-980392"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-364822"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "relevant",
+  "verification_status": "verified",
+  "exclusion_reason": null
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/coffee-grounds-jkt",
+  "extracted_at": "2026-11-23T02:11:48+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.brand_name",
+   "identity.branch_name",
+   "identity.chain",
+   "location.neighborhood",
+   "location.nearest_landmark",
+   "location.landmark_distance_m",
+   "location.walking_time_minutes",
+   "contact.facebook",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.average",
+   "rating.review_count",
+   "rating.distribution.5",
+   "rating.distribution.4",
+   "rating.distribution.3",
+   "rating.distribution.2",
+   "rating.distribution.1",
+   "rating.distribution_matches_total",
+   "rating.percentile",
+   "rating.comparison_group_size",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "coffee_profile.roasting_information",
+   "customer_insights.themes",
+   "customer_insights.busiest_day",
+   "customer_insights.busiest_period",
+   "customer_insights.quietest_day",
+   "customer_insights.quietest_period",
+   "customer_insights.popular_times",
+   "geographic_context.nearby_landmarks"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/coffee-shops",
+  "dietary_raw": [],
+  "customers_say": null,
+  "admin_city": null,
+  "hours_note": null,
+  "listing_id": 1850954,
+  "images": [
+   "https://img.worldcafemap.com/venues/1850954/c2afd3eabfed57b4.jpg",
+   "https://img.worldcafemap.com/venues/1850954/692c0d477e4054b1.jpg",
+   "https://img.worldcafemap.com/venues/1850954/31e0e5dba03a5d99.jpg",
+   "https://img.worldcafemap.com/venues/1850954/637fd954e063d4e9.jpg",
+   "https://img.worldcafemap.com/venues/1850954/df7c0098e132f2d9.jpg",
+   "https://img.worldcafemap.com/venues/1850954/df133c05e9dd80e8.jpg",
+   "https://img.worldcafemap.com/venues/1850954/b9a7c91fbf58cf3b.jpg"
+  ]
+ }
+}

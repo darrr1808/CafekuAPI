@@ -1,0 +1,170 @@
+{
+ "identity": {
+  "name": "Temoe Santai",
+  "brand_name": null,
+  "branch_name": null,
+  "venue_type": "Tea Houses & Bubble Tea",
+  "categories": [
+   "Coffee",
+   "Tea Houses & Bubble Tea"
+  ],
+  "specialty_coffee": false,
+  "chain": null,
+  "description": "Temoe Santai is a Tea House based in Jakarta, Indonesia. Serves: Tea. It is open seven days a week.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": null,
+  "neighborhood": null,
+  "discovered_areas": [],
+  "address": "Jalan Asia Afrika",
+  "postal_code": null,
+  "latitude": -6.2276088,
+  "longitude": 106.7986514,
+  "nearest_landmark": null,
+  "landmark_distance_m": null,
+  "walking_time_minutes": null
+ },
+ "contact": {
+  "phone": null,
+  "website": null,
+  "instagram": null,
+  "facebook": null,
+  "tiktok": null,
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": null,
+  "review_count": null,
+  "distribution": {
+   "5": null,
+   "4": null,
+   "3": null,
+   "2": null,
+   "1": null
+  },
+  "distribution_matches_total": null,
+  "percentile": null,
+  "comparison_group_size": null
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [],
+  "features": [
+   "wifi"
+  ]
+ },
+ "amenities": [
+  "Free Wi-Fi"
+ ],
+ "opening_hours": {
+  "monday": "08:00-20:00",
+  "tuesday": "08:00-20:00",
+  "wednesday": "08:00-20:00",
+  "thursday": "08:00-20:00",
+  "friday": "08:00-20:00",
+  "saturday": "08:00-20:00",
+  "sunday": "08:00-20:00"
+ },
+ "customer_insights": {
+  "themes": [],
+  "busiest_day": null,
+  "busiest_period": null,
+  "quietest_day": null,
+  "quietest_period": null,
+  "popular_times": []
+ },
+ "geographic_context": {
+  "nearby_landmarks": [],
+  "nearby_specialty_coffee_shops": null,
+  "similar_venues": [
+   {
+    "name": "Neighbor",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/neighbor"
+   },
+   {
+    "name": "Sajiwa Coffee & Tea",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/sajiwa-coffee-and-tea"
+   },
+   {
+    "name": "Cafe Batavia",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/cafe-batavia"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-108537"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "needs_review",
+  "verification_status": "needs_review",
+  "exclusion_reason": "non-coffee category on source: Tea Houses & Bubble Tea"
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/temoe-santai",
+  "extracted_at": "2026-11-23T02:15:54+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.brand_name",
+   "identity.branch_name",
+   "identity.chain",
+   "location.district",
+   "location.neighborhood",
+   "location.postal_code",
+   "location.nearest_landmark",
+   "location.landmark_distance_m",
+   "location.walking_time_minutes",
+   "contact.phone",
+   "contact.website",
+   "contact.instagram",
+   "contact.facebook",
+   "contact.tiktok",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.average",
+   "rating.review_count",
+   "rating.distribution.5",
+   "rating.distribution.4",
+   "rating.distribution.3",
+   "rating.distribution.2",
+   "rating.distribution.1",
+   "rating.distribution_matches_total",
+   "rating.percentile",
+   "rating.comparison_group_size",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "coffee_profile.roasting_information",
+   "customer_insights.themes",
+   "customer_insights.busiest_day",
+   "customer_insights.busiest_period",
+   "customer_insights.quietest_day",
+   "customer_insights.quietest_period",
+   "customer_insights.popular_times",
+   "geographic_context.nearby_landmarks",
+   "geographic_context.nearby_specialty_coffee_shops"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/tea-houses",
+  "dietary_raw": [],
+  "customers_say": null,
+  "admin_city": null,
+  "hours_note": null,
+  "listing_id": 1845895,
+  "images": []
+ }
+}

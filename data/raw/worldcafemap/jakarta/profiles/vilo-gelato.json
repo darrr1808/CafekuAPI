@@ -1,0 +1,161 @@
+{
+ "identity": {
+  "name": "Vilo Gelato",
+  "brand_name": "Vilo Gelato",
+  "branch_name": null,
+  "venue_type": "Cafes & Coffee Shops",
+  "categories": [
+   "Coffee",
+   "Cafes & Coffee Shops"
+  ],
+  "specialty_coffee": true,
+  "chain": "Vilo Gelato",
+  "description": "Vilo Gelato is a Cafe in Jakarta, Indonesia. Also offers outdoor seating, delivery.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": null,
+  "neighborhood": null,
+  "discovered_areas": [],
+  "address": null,
+  "postal_code": null,
+  "latitude": -6.1753747,
+  "longitude": 106.8028877,
+  "nearest_landmark": null,
+  "landmark_distance_m": null,
+  "walking_time_minutes": null
+ },
+ "contact": {
+  "phone": "0812-8332-3278",
+  "website": "https://www.vilogelato.com",
+  "instagram": "https://instagram.com/vilogelato",
+  "facebook": null,
+  "tiktok": "https://tiktok.com/@vilogelato",
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": null,
+  "review_count": null,
+  "distribution": {
+   "5": null,
+   "4": null,
+   "3": null,
+   "2": null,
+   "1": null
+  },
+  "distribution_matches_total": null,
+  "percentile": null,
+  "comparison_group_size": null
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [],
+  "features": [
+   "wifi",
+   "outdoor_seating",
+   "delivery"
+  ]
+ },
+ "amenities": [
+  "Free Wi-Fi",
+  "Outdoor seating",
+  "Delivery"
+ ],
+ "opening_hours": {},
+ "customer_insights": {
+  "themes": [],
+  "busiest_day": null,
+  "busiest_period": null,
+  "quietest_day": null,
+  "quietest_period": null,
+  "popular_times": []
+ },
+ "geographic_context": {
+  "nearby_landmarks": [],
+  "nearby_specialty_coffee_shops": null,
+  "similar_venues": [
+   {
+    "name": "Circle K",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/circle-k"
+   },
+   {
+    "name": "Toodz House - Cipete",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toodz-house-cipete"
+   },
+   {
+    "name": "Kupi Aceh 88",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/kupi-aceh-88"
+   },
+   {
+    "name": "Delico",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/delico"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "relevant",
+  "verification_status": "verified",
+  "exclusion_reason": null
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/vilo-gelato",
+  "extracted_at": "2026-11-23T02:16:42+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.branch_name",
+   "location.district",
+   "location.neighborhood",
+   "location.address",
+   "location.postal_code",
+   "location.nearest_landmark",
+   "location.landmark_distance_m",
+   "location.walking_time_minutes",
+   "contact.facebook",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.average",
+   "rating.review_count",
+   "rating.distribution.5",
+   "rating.distribution.4",
+   "rating.distribution.3",
+   "rating.distribution.2",
+   "rating.distribution.1",
+   "rating.distribution_matches_total",
+   "rating.percentile",
+   "rating.comparison_group_size",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "coffee_profile.roasting_information",
+   "customer_insights.themes",
+   "customer_insights.busiest_day",
+   "customer_insights.busiest_period",
+   "customer_insights.quietest_day",
+   "customer_insights.quietest_period",
+   "customer_insights.popular_times",
+   "geographic_context.nearby_landmarks",
+   "geographic_context.nearby_specialty_coffee_shops"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/cafes",
+  "dietary_raw": [],
+  "customers_say": null,
+  "admin_city": null,
+  "hours_note": null,
+  "listing_id": 1850966,
+  "images": []
+ }
+}

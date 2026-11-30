@@ -1,0 +1,176 @@
+{
+ "identity": {
+  "name": "Kopi Kenangan",
+  "brand_name": "Kopi Kenangan",
+  "branch_name": null,
+  "venue_type": "Coffee Shops",
+  "categories": [
+   "Coffee",
+   "Coffee Shops"
+  ],
+  "specialty_coffee": false,
+  "chain": "Kopi Kenangan",
+  "description": "Kopi Kenangan is a coffee shop located in Jakarta, Indonesia. The establishment serves specialty coffee and is halal-certified. Amenities include on-site roasting and delivery services.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": null,
+  "neighborhood": null,
+  "discovered_areas": [],
+  "address": "68 Jalan Pangeran Antasari, Jakarta Selatan",
+  "postal_code": "12150",
+  "latitude": -6.2653271,
+  "longitude": 106.8082843,
+  "nearest_landmark": null,
+  "landmark_distance_m": null,
+  "walking_time_minutes": null
+ },
+ "contact": {
+  "phone": null,
+  "website": "https://kopikenangan.com",
+  "instagram": "https://instagram.com/kopikenangan.id",
+  "facebook": null,
+  "tiktok": null,
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": null,
+  "review_count": null,
+  "distribution": {
+   "5": null,
+   "4": null,
+   "3": null,
+   "2": null,
+   "1": null
+  },
+  "distribution_matches_total": null,
+  "percentile": null,
+  "comparison_group_size": null
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [
+   "Roasts on-site"
+  ],
+  "features": [
+   "roasts_on_site",
+   "delivery"
+  ]
+ },
+ "amenities": [
+  "Roasts on-site",
+  "Delivery"
+ ],
+ "opening_hours": {
+  "monday": "07:00-22:00",
+  "tuesday": "07:00-22:00",
+  "wednesday": "07:00-22:00",
+  "thursday": "07:00-22:00",
+  "friday": "07:00-22:00",
+  "saturday": "07:00-22:00",
+  "sunday": "07:00-22:00"
+ },
+ "customer_insights": {
+  "themes": [],
+  "busiest_day": null,
+  "busiest_period": null,
+  "quietest_day": null,
+  "quietest_period": null,
+  "popular_times": []
+ },
+ "geographic_context": {
+  "nearby_landmarks": [],
+  "nearby_specialty_coffee_shops": 0,
+  "similar_venues": [
+   {
+    "name": "Djournal Coffee at Cafe Kissa",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/djournal-coffee-at-cafe-kissa"
+   },
+   {
+    "name": "Sunyi Coffee - Barito - di taman ayodia",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/sunyi-coffee-barito-di-taman-ayodia"
+   },
+   {
+    "name": "Gudda Coffee",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/gudda-coffee"
+   },
+   {
+    "name": "Giyanti Coffee Roastery",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/giyanti-coffee-roastery"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "relevant",
+  "verification_status": "verified",
+  "exclusion_reason": null
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/kopi-kenangan-685513",
+  "extracted_at": "2026-11-23T02:13:10+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.branch_name",
+   "location.district",
+   "location.neighborhood",
+   "location.nearest_landmark",
+   "location.landmark_distance_m",
+   "location.walking_time_minutes",
+   "contact.phone",
+   "contact.facebook",
+   "contact.tiktok",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.average",
+   "rating.review_count",
+   "rating.distribution.5",
+   "rating.distribution.4",
+   "rating.distribution.3",
+   "rating.distribution.2",
+   "rating.distribution.1",
+   "rating.distribution_matches_total",
+   "rating.percentile",
+   "rating.comparison_group_size",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "customer_insights.themes",
+   "customer_insights.busiest_day",
+   "customer_insights.busiest_period",
+   "customer_insights.quietest_day",
+   "customer_insights.quietest_period",
+   "customer_insights.popular_times",
+   "geographic_context.nearby_landmarks"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/coffee-shops",
+  "dietary_raw": [],
+  "customers_say": null,
+  "admin_city": null,
+  "hours_note": null,
+  "listing_id": 1853860,
+  "images": [
+   "https://img.worldcafemap.com/venues/1853860/a86160a00f9dd63e.jpg",
+   "https://img.worldcafemap.com/venues/1853860/de49615cf5139ea2.jpg",
+   "https://img.worldcafemap.com/venues/1853860/adee7fd33703eae5.jpg",
+   "https://img.worldcafemap.com/venues/1853860/aef990fe074433eb.png",
+   "https://img.worldcafemap.com/venues/1853860/d619493d7c083406.png",
+   "https://img.worldcafemap.com/venues/1853860/5242b1a2de696cf5.jpg",
+   "https://img.worldcafemap.com/venues/1853860/403f856f6fbde0ae.jpg",
+   "https://img.worldcafemap.com/venues/1853860/336508b0bb70d15a.jpg"
+  ]
+ }
+}

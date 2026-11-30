@@ -1,0 +1,1180 @@
+{
+ "identity": {
+  "name": "Greyhound Cafe Gunawarman",
+  "brand_name": null,
+  "branch_name": null,
+  "venue_type": "Cafes & Coffee Shops",
+  "categories": [
+   "Coffee",
+   "Cafes & Coffee Shops"
+  ],
+  "specialty_coffee": false,
+  "chain": null,
+  "description": "Greyhound Cafe Gunawarman is a Cafe based in Selong, Kecamatan Kebayoran Baru, Jakarta, Indonesia. Dietary options: vegetarian. Rated 4.6★ by 1279 customers.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": "Kecamatan Kebayoran Baru",
+  "neighborhood": "Selong",
+  "discovered_areas": [],
+  "address": "Jalan Gunawarman No: 36A, Jl. Senopati, RT.5/RW.2, Selong, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12110, Indonesia",
+  "postal_code": "12110",
+  "latitude": -6.237762399999999,
+  "longitude": 106.8071289,
+  "nearest_landmark": "ASEAN Headquarters",
+  "landmark_distance_m": 966,
+  "walking_time_minutes": 13
+ },
+ "contact": {
+  "phone": "+62 895-2432-9830",
+  "website": "https://arenagourmet.com/restaurant/greyhound-cafe.html",
+  "instagram": "https://instagram.com/arena_corp",
+  "facebook": null,
+  "tiktok": null,
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": 4.6,
+  "review_count": 1279,
+  "distribution": {
+   "5": 932,
+   "4": 250,
+   "3": 59,
+   "2": 11,
+   "1": 27
+  },
+  "distribution_matches_total": true,
+  "percentile": null,
+  "comparison_group_size": 34
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [],
+  "features": [
+   "breakfast",
+   "wifi"
+  ]
+ },
+ "amenities": [
+  "Breakfast",
+  "Free Wi-Fi"
+ ],
+ "opening_hours": {},
+ "customer_insights": {
+  "themes": [
+   {
+    "theme": "Ambiance",
+    "mentions": 2
+   }
+  ],
+  "busiest_day": "saturday",
+  "busiest_period": "evening",
+  "quietest_day": "sunday",
+  "quietest_period": null,
+  "popular_times": {
+   "friday": [
+    {
+     "time": {
+      "hour": 0
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 1
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 2
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 3
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 4
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 5
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 6
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 7
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 8
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 9
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 10
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 11
+     },
+     "popular_index": 32
+    },
+    {
+     "time": {
+      "hour": 12
+     },
+     "popular_index": 41
+    },
+    {
+     "time": {
+      "hour": 13
+     },
+     "popular_index": 50
+    },
+    {
+     "time": {
+      "hour": 14
+     },
+     "popular_index": 52
+    },
+    {
+     "time": {
+      "hour": 15
+     },
+     "popular_index": 54
+    },
+    {
+     "time": {
+      "hour": 16
+     },
+     "popular_index": 57
+    },
+    {
+     "time": {
+      "hour": 17
+     },
+     "popular_index": 73
+    },
+    {
+     "time": {
+      "hour": 18
+     },
+     "popular_index": 89
+    },
+    {
+     "time": {
+      "hour": 19
+     },
+     "popular_index": 94
+    },
+    {
+     "time": {
+      "hour": 20
+     },
+     "popular_index": 88
+    },
+    {
+     "time": {
+      "hour": 21
+     },
+     "popular_index": 73
+    },
+    {
+     "time": {
+      "hour": 22
+     },
+     "popular_index": 59
+    },
+    {
+     "time": {
+      "hour": 23
+     },
+     "popular_index": 45
+    }
+   ],
+   "monday": [
+    {
+     "time": {
+      "hour": 0
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 1
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 2
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 3
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 4
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 5
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 6
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 7
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 8
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 9
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 10
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 11
+     },
+     "popular_index": 25
+    },
+    {
+     "time": {
+      "hour": 12
+     },
+     "popular_index": 35
+    },
+    {
+     "time": {
+      "hour": 13
+     },
+     "popular_index": 42
+    },
+    {
+     "time": {
+      "hour": 14
+     },
+     "popular_index": 44
+    },
+    {
+     "time": {
+      "hour": 15
+     },
+     "popular_index": 49
+    },
+    {
+     "time": {
+      "hour": 16
+     },
+     "popular_index": 58
+    },
+    {
+     "time": {
+      "hour": 17
+     },
+     "popular_index": 74
+    },
+    {
+     "time": {
+      "hour": 18
+     },
+     "popular_index": 88
+    },
+    {
+     "time": {
+      "hour": 19
+     },
+     "popular_index": 95
+    },
+    {
+     "time": {
+      "hour": 20
+     },
+     "popular_index": 84
+    },
+    {
+     "time": {
+      "hour": 21
+     },
+     "popular_index": 62
+    },
+    {
+     "time": {
+      "hour": 22
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 23
+     },
+     "popular_index": 0
+    }
+   ],
+   "sunday": [
+    {
+     "time": {
+      "hour": 0
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 1
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 2
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 3
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 4
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 5
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 6
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 7
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 8
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 9
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 10
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 11
+     },
+     "popular_index": 25
+    },
+    {
+     "time": {
+      "hour": 12
+     },
+     "popular_index": 33
+    },
+    {
+     "time": {
+      "hour": 13
+     },
+     "popular_index": 38
+    },
+    {
+     "time": {
+      "hour": 14
+     },
+     "popular_index": 43
+    },
+    {
+     "time": {
+      "hour": 15
+     },
+     "popular_index": 44
+    },
+    {
+     "time": {
+      "hour": 16
+     },
+     "popular_index": 45
+    },
+    {
+     "time": {
+      "hour": 17
+     },
+     "popular_index": 43
+    },
+    {
+     "time": {
+      "hour": 18
+     },
+     "popular_index": 42
+    },
+    {
+     "time": {
+      "hour": 19
+     },
+     "popular_index": 39
+    },
+    {
+     "time": {
+      "hour": 20
+     },
+     "popular_index": 35
+    },
+    {
+     "time": {
+      "hour": 21
+     },
+     "popular_index": 27
+    },
+    {
+     "time": {
+      "hour": 22
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 23
+     },
+     "popular_index": 0
+    }
+   ],
+   "tuesday": [
+    {
+     "time": {
+      "hour": 0
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 1
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 2
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 3
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 4
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 5
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 6
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 7
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 8
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 9
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 10
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 11
+     },
+     "popular_index": 34
+    },
+    {
+     "time": {
+      "hour": 12
+     },
+     "popular_index": 46
+    },
+    {
+     "time": {
+      "hour": 13
+     },
+     "popular_index": 53
+    },
+    {
+     "time": {
+      "hour": 14
+     },
+     "popular_index": 53
+    },
+    {
+     "time": {
+      "hour": 15
+     },
+     "popular_index": 51
+    },
+    {
+     "time": {
+      "hour": 16
+     },
+     "popular_index": 58
+    },
+    {
+     "time": {
+      "hour": 17
+     },
+     "popular_index": 73
+    },
+    {
+     "time": {
+      "hour": 18
+     },
+     "popular_index": 81
+    },
+    {
+     "time": {
+      "hour": 19
+     },
+     "popular_index": 83
+    },
+    {
+     "time": {
+      "hour": 20
+     },
+     "popular_index": 63
+    },
+    {
+     "time": {
+      "hour": 21
+     },
+     "popular_index": 42
+    },
+    {
+     "time": {
+      "hour": 22
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 23
+     },
+     "popular_index": 0
+    }
+   ],
+   "saturday": [
+    {
+     "time": {
+      "hour": 0
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 1
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 2
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 3
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 4
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 5
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 6
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 7
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 8
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 9
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 10
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 11
+     },
+     "popular_index": 20
+    },
+    {
+     "time": {
+      "hour": 12
+     },
+     "popular_index": 26
+    },
+    {
+     "time": {
+      "hour": 13
+     },
+     "popular_index": 32
+    },
+    {
+     "time": {
+      "hour": 14
+     },
+     "popular_index": 33
+    },
+    {
+     "time": {
+      "hour": 15
+     },
+     "popular_index": 36
+    },
+    {
+     "time": {
+      "hour": 16
+     },
+     "popular_index": 38
+    },
+    {
+     "time": {
+      "hour": 17
+     },
+     "popular_index": 56
+    },
+    {
+     "time": {
+      "hour": 18
+     },
+     "popular_index": 77
+    },
+    {
+     "time": {
+      "hour": 19
+     },
+     "popular_index": 94
+    },
+    {
+     "time": {
+      "hour": 20
+     },
+     "popular_index": 100
+    },
+    {
+     "time": {
+      "hour": 21
+     },
+     "popular_index": 94
+    },
+    {
+     "time": {
+      "hour": 22
+     },
+     "popular_index": 83
+    },
+    {
+     "time": {
+      "hour": 23
+     },
+     "popular_index": 66
+    }
+   ],
+   "thursday": [
+    {
+     "time": {
+      "hour": 0
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 1
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 2
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 3
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 4
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 5
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 6
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 7
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 8
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 9
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 10
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 11
+     },
+     "popular_index": 36
+    },
+    {
+     "time": {
+      "hour": 12
+     },
+     "popular_index": 48
+    },
+    {
+     "time": {
+      "hour": 13
+     },
+     "popular_index": 54
+    },
+    {
+     "time": {
+      "hour": 14
+     },
+     "popular_index": 51
+    },
+    {
+     "time": {
+      "hour": 15
+     },
+     "popular_index": 50
+    },
+    {
+     "time": {
+      "hour": 16
+     },
+     "popular_index": 52
+    },
+    {
+     "time": {
+      "hour": 17
+     },
+     "popular_index": 65
+    },
+    {
+     "time": {
+      "hour": 18
+     },
+     "popular_index": 74
+    },
+    {
+     "time": {
+      "hour": 19
+     },
+     "popular_index": 77
+    },
+    {
+     "time": {
+      "hour": 20
+     },
+     "popular_index": 62
+    },
+    {
+     "time": {
+      "hour": 21
+     },
+     "popular_index": 42
+    },
+    {
+     "time": {
+      "hour": 22
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 23
+     },
+     "popular_index": 0
+    }
+   ],
+   "wednesday": [
+    {
+     "time": {
+      "hour": 0
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 1
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 2
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 3
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 4
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 5
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 6
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 7
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 8
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 9
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 10
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 11
+     },
+     "popular_index": 31
+    },
+    {
+     "time": {
+      "hour": 12
+     },
+     "popular_index": 40
+    },
+    {
+     "time": {
+      "hour": 13
+     },
+     "popular_index": 48
+    },
+    {
+     "time": {
+      "hour": 14
+     },
+     "popular_index": 53
+    },
+    {
+     "time": {
+      "hour": 15
+     },
+     "popular_index": 53
+    },
+    {
+     "time": {
+      "hour": 16
+     },
+     "popular_index": 63
+    },
+    {
+     "time": {
+      "hour": 17
+     },
+     "popular_index": 78
+    },
+    {
+     "time": {
+      "hour": 18
+     },
+     "popular_index": 91
+    },
+    {
+     "time": {
+      "hour": 19
+     },
+     "popular_index": 89
+    },
+    {
+     "time": {
+      "hour": 20
+     },
+     "popular_index": 73
+    },
+    {
+     "time": {
+      "hour": 21
+     },
+     "popular_index": 47
+    },
+    {
+     "time": {
+      "hour": 22
+     },
+     "popular_index": 0
+    },
+    {
+     "time": {
+      "hour": 23
+     },
+     "popular_index": 0
+    }
+   ]
+  }
+ },
+ "geographic_context": {
+  "nearby_landmarks": [
+   "ASEAN Headquarters"
+  ],
+  "nearby_specialty_coffee_shops": null,
+  "similar_venues": [
+   {
+    "name": "Cafe Batavia",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/cafe-batavia"
+   },
+   {
+    "name": "Tanamera",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/tanamera"
+   },
+   {
+    "name": "Jakarta Coffee House",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/jakarta-coffee-house"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-108537"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "relevant",
+  "verification_status": "verified",
+  "exclusion_reason": null
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/greyhound-cafe-gunawarman",
+  "extracted_at": "2026-11-23T02:09:56+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.brand_name",
+   "identity.branch_name",
+   "identity.chain",
+   "contact.facebook",
+   "contact.tiktok",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.percentile",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "coffee_profile.roasting_information",
+   "customer_insights.quietest_period",
+   "geographic_context.nearby_specialty_coffee_shops"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/cafes",
+  "dietary_raw": [],
+  "customers_say": "In recent Google reviews, Ambiance is mentioned most often (2 times). 92% of ratings give 4 stars or more. It is typically busiest on Saturday in the evening. Summarised from themes in recent Google reviews.",
+  "admin_city": "Jakarta Selatan",
+  "hours_note": null,
+  "listing_id": 3141894,
+  "images": [
+   "https://img.worldcafemap.com/venues/3141894/2c075a0a7d9ba4c5.jpg",
+   "https://img.worldcafemap.com/venues/3141894/6da8fc5ff6579443.png",
+   "https://img.worldcafemap.com/venues/3141894/3ee2f2a30eb9bfed.png",
+   "https://img.worldcafemap.com/venues/3141894/2227aa42fdd03de6.png",
+   "https://img.worldcafemap.com/venues/3141894/df32dfa47ce47398.png",
+   "https://img.worldcafemap.com/venues/3141894/935c1486f2b22e30.png",
+   "https://img.worldcafemap.com/venues/3141894/b91f96534bd19827.png",
+   "https://img.worldcafemap.com/venues/3141894/9c2a0d84dd31fe1f.png",
+   "https://img.worldcafemap.com/venues/3141894/70a8b06d6fbf617d.png"
+  ]
+ }
+}

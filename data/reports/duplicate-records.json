@@ -1,0 +1,274 @@
+[
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/biggby-coffee",
+  "dropped": null,
+  "names": [
+   "Biggby Coffee",
+   "Biggby Coffee"
+  ],
+  "address": [
+   null,
+   "No. 21 Jl. Muara Karang Raya, Blok Z 1B, Jakarta Utara"
+  ],
+  "distance_m": 11086.0,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/chatime",
+  "dropped": null,
+  "names": [
+   "Chatime",
+   "Chatime"
+  ],
+  "address": [
+   "Jalan Tanjung Duren Raya",
+   null
+  ],
+  "distance_m": 1939.3,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/chatime",
+  "dropped": null,
+  "names": [
+   "Chatime",
+   "Chatime"
+  ],
+  "address": [
+   "Jalan Tanjung Duren Raya",
+   "361 Jalan Tanjung Duren Barat I, Jakarta Barat"
+  ],
+  "distance_m": 513.4,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/chatime",
+  "dropped": null,
+  "names": [
+   "Chatime",
+   "Chatime"
+  ],
+  "address": [
+   "Jalan Tanjung Duren Raya",
+   null
+  ],
+  "distance_m": 10649.5,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/haus",
+  "dropped": null,
+  "names": [
+   "Haus!",
+   "Haus!"
+  ],
+  "address": [
+   null,
+   null
+  ],
+  "distance_m": 8154.1,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   null
+  ],
+  "distance_m": 3123.5,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   "25 Jl. Tomang Raya, Tomang, Grogol petamburan, West Jakarta"
+  ],
+  "distance_m": 2141.9,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   "12 Jalan Kemang Raya, South Jakarta"
+  ],
+  "distance_m": 10064.5,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   null
+  ],
+  "distance_m": 7391.1,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   "56 Jalan Barito II, South Jakarta"
+  ],
+  "distance_m": 8193.7,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   null
+  ],
+  "distance_m": 7811.3,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   null
+  ],
+  "distance_m": 5552.7,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   null
+  ],
+  "distance_m": 8748.8,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   "Jalan Hayam Wuruk, West Jakarta"
+  ],
+  "distance_m": 4799.2,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   "Jl. Tanah Abang II No.76, Central Jakarta"
+  ],
+  "distance_m": 3534.3,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-128242",
+  "dropped": null,
+  "names": [
+   "Starbucks",
+   "Starbucks"
+  ],
+  "address": [
+   "10 Jalan Rambutan Barat I, Jakarta Barat",
+   "Jalan Letjen. S. Parman"
+  ],
+  "distance_m": 2683.3,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ },
+ {
+  "type": "same_name_different_branch",
+  "kept": "https://worldcafemap.com/en/indonesia/jakarta/tomoro-coffee",
+  "dropped": null,
+  "names": [
+   "TOMORO Coffee",
+   "TOMORO Coffee"
+  ],
+  "address": [
+   "431B Jalan Tanjung Duren Raya, Jakarta Barat",
+   "351 Jalan Tanjung Duren Raya, Jakarta Barat"
+  ],
+  "distance_m": 977.2,
+  "action": "kept_separate",
+  "note": "branches differ by address/coordinates - not merged"
+ }
+]

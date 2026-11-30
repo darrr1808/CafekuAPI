@@ -1,0 +1,177 @@
+{
+ "identity": {
+  "name": "Tanamera",
+  "brand_name": null,
+  "branch_name": null,
+  "venue_type": "Cafes & Coffee Shops",
+  "categories": [
+   "Coffee",
+   "Cafes & Coffee Shops"
+  ],
+  "specialty_coffee": false,
+  "chain": null,
+  "description": "Tanamera is a Cafe based in Jakarta, Indonesia. Also offers outdoor seating, delivery.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": null,
+  "neighborhood": null,
+  "discovered_areas": [],
+  "address": "Kav 52-53 Jalan Jenderal Sudirman, South Jakarta",
+  "postal_code": "12190",
+  "latitude": -6.2236254,
+  "longitude": 106.8096599,
+  "nearest_landmark": null,
+  "landmark_distance_m": null,
+  "walking_time_minutes": null
+ },
+ "contact": {
+  "phone": "+6281289019989",
+  "website": "https://tanameracoffee.com/",
+  "instagram": "https://instagram.com/tanameracoffee",
+  "facebook": null,
+  "tiktok": null,
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": null,
+  "review_count": null,
+  "distribution": {
+   "5": null,
+   "4": null,
+   "3": null,
+   "2": null,
+   "1": null
+  },
+  "distribution_matches_total": null,
+  "percentile": null,
+  "comparison_group_size": null
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [],
+  "features": [
+   "wifi",
+   "outdoor_seating",
+   "wheelchair",
+   "delivery",
+   "alcohol",
+   "breakfast"
+  ]
+ },
+ "amenities": [
+  "Free Wi-Fi",
+  "Outdoor seating",
+  "Wheelchair access",
+  "Delivery",
+  "Serves alcohol",
+  "Breakfast"
+ ],
+ "opening_hours": {},
+ "customer_insights": {
+  "themes": [],
+  "busiest_day": null,
+  "busiest_period": null,
+  "quietest_day": null,
+  "quietest_period": null,
+  "popular_times": []
+ },
+ "geographic_context": {
+  "nearby_landmarks": [],
+  "nearby_specialty_coffee_shops": null,
+  "similar_venues": [
+   {
+    "name": "Cafe Batavia",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/cafe-batavia"
+   },
+   {
+    "name": "Tanamera Coffee",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/tanamera-coffee"
+   },
+   {
+    "name": "Circle K",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/circle-k"
+   },
+   {
+    "name": "Toodz House - Cipete",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/toodz-house-cipete"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "relevant",
+  "verification_status": "verified",
+  "exclusion_reason": null
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/tanamera",
+  "extracted_at": "2026-11-23T02:15:47+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.brand_name",
+   "identity.branch_name",
+   "identity.chain",
+   "location.district",
+   "location.neighborhood",
+   "location.nearest_landmark",
+   "location.landmark_distance_m",
+   "location.walking_time_minutes",
+   "contact.facebook",
+   "contact.tiktok",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.average",
+   "rating.review_count",
+   "rating.distribution.5",
+   "rating.distribution.4",
+   "rating.distribution.3",
+   "rating.distribution.2",
+   "rating.distribution.1",
+   "rating.distribution_matches_total",
+   "rating.percentile",
+   "rating.comparison_group_size",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "coffee_profile.roasting_information",
+   "customer_insights.themes",
+   "customer_insights.busiest_day",
+   "customer_insights.busiest_period",
+   "customer_insights.quietest_day",
+   "customer_insights.quietest_period",
+   "customer_insights.popular_times",
+   "geographic_context.nearby_landmarks",
+   "geographic_context.nearby_specialty_coffee_shops"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/cafes",
+  "dietary_raw": [],
+  "customers_say": null,
+  "admin_city": "Jakarta Selatan",
+  "hours_note": null,
+  "listing_id": 1850972,
+  "images": [
+   "https://img.worldcafemap.com/venues/1850972/4a562be468c8bc5e.png",
+   "https://img.worldcafemap.com/venues/1850972/cf08d8b7a83e32d1.jpg",
+   "https://img.worldcafemap.com/venues/1850972/d9f2cbac32c58c12.png",
+   "https://img.worldcafemap.com/venues/1850972/e5854fed6f7fb099.jpg",
+   "https://img.worldcafemap.com/venues/1850972/70ff0b253b04322b.jpg",
+   "https://img.worldcafemap.com/venues/1850972/4528c49f6b499ced.jpg",
+   "https://img.worldcafemap.com/venues/1850972/3680b3c2059523e1.jpg",
+   "https://img.worldcafemap.com/venues/1850972/145df2cb76508a8c.png"
+  ]
+ }
+}

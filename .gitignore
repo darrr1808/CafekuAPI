@@ -1,0 +1,12 @@
+.vercel
+.env*
+.venv/
+__pycache__/
+*.pyc
+backend/node_modules/
+backend/dist/
+backend/coverage/
+data/state.db
+data/state.db-journal
+.DS_Store
+Thumbs.db

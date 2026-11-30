@@ -1,0 +1,158 @@
+{
+ "identity": {
+  "name": "Monolog Coffee Company Plaza Senayan",
+  "brand_name": null,
+  "branch_name": null,
+  "venue_type": "Coffee Shops",
+  "categories": [
+   "Coffee",
+   "Coffee Shops"
+  ],
+  "specialty_coffee": false,
+  "chain": null,
+  "description": "Monolog Coffee Company Plaza Senayan is a Coffee Shop based in Gelora, Kecamatan Tanah Abang, Jakarta, Indonesia. Known for mocha. Dietary options: vegetarian. Rated 4.6★ by 3353 customers.",
+  "known_for": []
+ },
+ "location": {
+  "country": "Indonesia",
+  "province": "DKI Jakarta",
+  "city": "Jakarta",
+  "district": "Kecamatan Tanah Abang",
+  "neighborhood": "Gelora",
+  "discovered_areas": [],
+  "address": "Plaza Senayan Mall, Palm Gate Entrance, Jl. Asia Afrika No.8 CP 101 B, RT.1/RW.3, Gelora, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10270, Indonesia",
+  "postal_code": "10270",
+  "latitude": -6.2256025,
+  "longitude": 106.8001452,
+  "nearest_landmark": "Senayan Mastercard",
+  "landmark_distance_m": 288,
+  "walking_time_minutes": 4
+ },
+ "contact": {
+  "phone": "+62 21 5725144",
+  "website": "http://www.monolog-coffee.com/",
+  "instagram": null,
+  "facebook": null,
+  "tiktok": null,
+  "youtube": null,
+  "whatsapp": null,
+  "email": null
+ },
+ "rating": {
+  "average": 4.6,
+  "review_count": 3353,
+  "distribution": {
+   "5": 2281,
+   "4": 793,
+   "3": 201,
+   "2": 34,
+   "1": 44
+  },
+  "distribution_matches_total": true,
+  "percentile": null,
+  "comparison_group_size": 34
+ },
+ "coffee_profile": {
+  "known_for": [],
+  "signature_drinks": [],
+  "brewing_methods": [],
+  "roasting_information": [],
+  "features": [
+   "breakfast",
+   "wifi"
+  ]
+ },
+ "amenities": [
+  "Breakfast",
+  "Free Wi-Fi"
+ ],
+ "opening_hours": {},
+ "customer_insights": {
+  "themes": [
+   {
+    "theme": "Ambiance",
+    "mentions": 2
+   },
+   {
+    "theme": "Food & drink quality",
+    "mentions": 2
+   }
+  ],
+  "busiest_day": null,
+  "busiest_period": null,
+  "quietest_day": null,
+  "quietest_period": null,
+  "popular_times": []
+ },
+ "geographic_context": {
+  "nearby_landmarks": [
+   "Senayan Mastercard"
+  ],
+  "nearby_specialty_coffee_shops": null,
+  "similar_venues": [
+   {
+    "name": "Cafe Batavia",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/cafe-batavia"
+   },
+   {
+    "name": "Tanamera",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/tanamera"
+   },
+   {
+    "name": "Jakarta Coffee House",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/jakarta-coffee-house"
+   },
+   {
+    "name": "Starbucks",
+    "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/starbucks-108537"
+   }
+  ]
+ },
+ "classification": {
+  "coffee_relevance": "relevant",
+  "verification_status": "verified",
+  "exclusion_reason": null
+ },
+ "source": {
+  "provider": "WorldCafeMap",
+  "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+  "profile_url": "https://worldcafemap.com/en/indonesia/jakarta/monolog-coffee-company-plaza-senayan",
+  "extracted_at": "2026-11-23T02:09:42+07:00",
+  "source_last_updated": null,
+  "extraction_status": "parsed",
+  "missing_fields": [
+   "identity.brand_name",
+   "identity.branch_name",
+   "identity.chain",
+   "contact.instagram",
+   "contact.facebook",
+   "contact.tiktok",
+   "contact.youtube",
+   "contact.whatsapp",
+   "contact.email",
+   "rating.percentile",
+   "coffee_profile.known_for",
+   "coffee_profile.signature_drinks",
+   "coffee_profile.brewing_methods",
+   "coffee_profile.roasting_information",
+   "customer_insights.busiest_day",
+   "customer_insights.busiest_period",
+   "customer_insights.quietest_day",
+   "customer_insights.quietest_period",
+   "customer_insights.popular_times",
+   "geographic_context.nearby_specialty_coffee_shops"
+  ],
+  "extraction_errors": []
+ },
+ "_extras": {
+  "category_url": "https://worldcafemap.com/en/indonesia/jakarta/coffee-shops",
+  "dietary_raw": [],
+  "customers_say": "In recent Google reviews, Ambiance is mentioned most often (2 times). 92% of ratings give 4 stars or more. Drinks customers recommend include mocha. Reviewers also highlight Food & drink quality. Summarised from themes in recent Google reviews.",
+  "admin_city": "Jakarta Pusat",
+  "hours_note": null,
+  "listing_id": 3141892,
+  "images": [
+   "https://img.worldcafemap.com/venues/3141892/64f61b3ddd801b81.jpg"
+  ]
+ }
+}

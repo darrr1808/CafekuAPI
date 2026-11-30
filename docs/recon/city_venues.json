@@ -1,0 +1,4882 @@
+[
+ {
+  "id": 3141882,
+  "slug": "cafe-kissa-grand-indonesia",
+  "name": "Cafe Kissa - Grand Indonesia",
+  "address": "Grand Indonesia, East Mall, Ground Floor Jalan M.H. Thamrin No. 1, RT.1/RW.5 No.1, RT.1/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10310",
+  "rating": 4.9,
+  "ratingCount": 7025,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "reservations"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141882/c4de3eb3a50d8795.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1965034,
+  "lng": 106.8221598,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141891,
+  "slug": "giyanti-coffee-roastery",
+  "name": "Giyanti Coffee Roastery",
+  "address": "Jl. Surabaya No.20, RT.15/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10310",
+  "rating": 4.6,
+  "ratingCount": 4318,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "delivery",
+   "outdoor-seating",
+   "drive-through",
+   "takeaway",
+   "laptop-friendly",
+   "wheelchair",
+   "brunch",
+   "reservations",
+   "family",
+   "parking"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141891/f260d2ba7f67dfd0.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1988778,
+  "lng": 106.8394721,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141879,
+  "slug": "djournal-coffee-at-cafe-kissa",
+  "name": "Djournal Coffee at Cafe Kissa",
+  "address": "Shinta Lobby, Grand Indonesia East Mall, Jl. Tlk. Betung I No.45A Lantai Dasar, RT.1/RW.5, Menteng, Central Jakarta City, Jakarta 10310, Indonesia",
+  "rating": 5,
+  "ratingCount": 2784,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "delivery",
+   "takeaway",
+   "laptop-friendly",
+   "brunch"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141879/0c5457bfc6d08ec1.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.196466699999999,
+  "lng": 106.82213,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141906,
+  "slug": "pan-cafe",
+  "name": "Pan Cafe",
+  "address": "Jl. Blora No.31, RT.2/RW.6, Dukuh Atas, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10310",
+  "rating": 4.3,
+  "ratingCount": 391,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141906/afe899a98077d1e9.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2015641,
+  "lng": 106.8234768,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844381,
+  "slug": "cafe-batavia",
+  "name": "Cafe Batavia",
+  "address": "Jalan Pintu Besar Utara No.14, West Jakarta",
+  "rating": 4.5,
+  "ratingCount": 9431,
+  "priceRange": null,
+  "amenities": [
+   "wheelchair",
+   "breakfast",
+   "wifi",
+   "reservations",
+   "bar"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1844381/5a732138dc5df826.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1344159,
+  "lng": 106.812774,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141880,
+  "slug": "lucky-cat-coffee-and-kitchen",
+  "name": "Lucky Cat Coffee & Kitchen",
+  "address": "Parkir Selatan Plaza Festival, Jl. H. R. Rasuna Said No.C22 2, RT.2/RW.5, Karet Kuningan, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12940",
+  "rating": 4.4,
+  "ratingCount": 5844,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141880/49ca00b6de2c5ff6.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2215466,
+  "lng": 106.8334701,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141904,
+  "slug": "anomali-coffee",
+  "name": "Anomali Coffee",
+  "address": "Jl. Senopati No.19, RT.6/RW.3, Senayan, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12190",
+  "rating": 4.5,
+  "ratingCount": 4602,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141904/826cd2d55d8de1e1.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2305277,
+  "lng": 106.8080848,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141892,
+  "slug": "monolog-coffee-company-plaza-senayan",
+  "name": "Monolog Coffee Company Plaza Senayan",
+  "address": "Plaza Senayan Mall, Palm Gate Entrance, Jl. Asia Afrika No.8 CP 101 B, RT.1/RW.3, Gelora, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10270, Indonesia",
+  "rating": 4.6,
+  "ratingCount": 3353,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141892/64f61b3ddd801b81.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2256025,
+  "lng": 106.8001452,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141898,
+  "slug": "djournal-coffee-10310",
+  "name": "Djournal Coffee",
+  "address": "Lobby Pandawa, Grand Indonesia West Mall, Jl. M.H. Thamrin No.1 Ground Floor, Kb. Melati, Kebon Melati, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10310",
+  "rating": 4.6,
+  "ratingCount": 2751,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141898/ec12e8371f6bbddf.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1949679,
+  "lng": 106.820296,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858187,
+  "slug": "1-15-coffe-menteng",
+  "name": "1/15 Coffe Menteng",
+  "address": "",
+  "rating": 4.5,
+  "ratingCount": 2718,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1858187/f2d1f7c4b683500c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.197735815384616,
+  "lng": 106.8240144538461,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141889,
+  "slug": "pison-coffee-jakarta",
+  "name": "Pison Coffee Jakarta",
+  "address": "Jl. Kertanegara Jl. Senopati No.70, RT.10/RW.3, Rw. Bar., Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12160",
+  "rating": 4.6,
+  "ratingCount": 2465,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141889/e8c6eadb6a7f5960.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.2335617,
+  "lng": 106.8119521,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141890,
+  "slug": "djakarta-kafe",
+  "name": "Djakarta Kafe",
+  "address": "Gedung Djakarta Theatre, Jl. M.H. Thamrin No.9, RT.2/RW.1, Kb. Sirih, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10340, Indonesia",
+  "rating": 4.2,
+  "ratingCount": 1794,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi",
+   "outdoor-seating",
+   "reservations",
+   "bar",
+   "live-music",
+   "air-con"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141890/505c03e55b861f03.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1865817,
+  "lng": 106.8239871,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141900,
+  "slug": "fillmore-coffee",
+  "name": "Fillmore Coffee",
+  "address": "Kuningan, Jl. H. Sidik No.7, RT.4/RW.6, Kuningan, Karet Kuningan, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12940",
+  "rating": 4.6,
+  "ratingCount": 1397,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141900/540d728710902870.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.220375,
+  "lng": 106.823469,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141894,
+  "slug": "greyhound-cafe-gunawarman",
+  "name": "Greyhound Cafe Gunawarman",
+  "address": "Jalan Gunawarman No: 36A, Jl. Senopati, RT.5/RW.2, Selong, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12110, Indonesia",
+  "rating": 4.6,
+  "ratingCount": 1279,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141894/2c075a0a7d9ba4c5.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.237762399999999,
+  "lng": 106.8071289,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141886,
+  "slug": "titik-temu-cafe-agora-mall",
+  "name": "Titik Temu Cafe Agora Mall",
+  "address": "Jl. M.H. Thamrin No.10, RT.14/RW.20, Kb. Melati, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10230, Indonesia",
+  "rating": 4.9,
+  "ratingCount": 966,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141886/a4e0e2dc7c6cb4ee.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.198581099999999,
+  "lng": 106.8218975,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141914,
+  "slug": "sunyi-coffee-barito-di-taman-ayodia",
+  "name": "Sunyi Coffee - Barito - di taman ayodia",
+  "address": "Jl. Barito I No.31, RT.4/RW.7, Kramat Pela, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12130, Indonesia",
+  "rating": 4.9,
+  "ratingCount": 917,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141914/47aa88d97d90ccb5.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2449007,
+  "lng": 106.7940151,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141918,
+  "slug": "glasmacher-coffee-cempaka-putih",
+  "name": "Glasmacher Coffee Cempaka Putih",
+  "address": "Jl. Cemp. Putih Tengah I No.A11, RT.9/RW.5, East Cempaka Putih, Cempaka Putih, Central Jakarta City, Jakarta 10570, Indonesia",
+  "rating": 4.7,
+  "ratingCount": 732,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141918/5684bfc5fd643cae.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1711059,
+  "lng": 106.86852,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1851243,
+  "slug": "jakarta-coffee-house",
+  "name": "Jakarta Coffee House",
+  "address": "",
+  "rating": 4.5,
+  "ratingCount": 725,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1851243/2f80ed3f8d869af9.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1873724,
+  "lng": 106.8281014,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141876,
+  "slug": "cafe-cali",
+  "name": "Cafe Cali",
+  "address": "The Orient Jakarta, Jl. Jend. Sudirman No.36 Level 32, RT.14/RW.1, Bend. Hilir, Kecamatan Tanah Abang, Jakarta, Daerah Khusus Ibukota Jakarta 10210",
+  "rating": 4.5,
+  "ratingCount": 722,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "outdoor-seating",
+   "takeaway",
+   "bar",
+   "live-music",
+   "laptop-friendly",
+   "wheelchair",
+   "brunch",
+   "reservations",
+   "family",
+   "parking"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141876/5946f52fbe88359b.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2156044,
+  "lng": 106.8161403,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141916,
+  "slug": "watt-coffee",
+  "name": "Watt Coffee",
+  "address": "The Capitol Park, RT.3, RT.3/RW.6, Kenari, Kec. Senen, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10430, Indonesia",
+  "rating": 4.5,
+  "ratingCount": 634,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi",
+   "outdoor-seating",
+   "delivery",
+   "takeaway",
+   "laptop-friendly",
+   "wheelchair",
+   "brunch",
+   "reservations",
+   "family",
+   "parking"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141916/d6c6b9d094ec3210.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1971335,
+  "lng": 106.8505063,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141884,
+  "slug": "upstairs-rooftop-cafe",
+  "name": "Upstairs Rooftop Cafe",
+  "address": "Jl. Danau Limboto No.45 5, RT.5/RW.4, Bend. Hilir, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10210",
+  "rating": 4.2,
+  "ratingCount": 561,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "outdoor-seating",
+   "delivery",
+   "takeaway",
+   "bar",
+   "laptop-friendly",
+   "brunch",
+   "reservations",
+   "family"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141884/3c5545f45aa50048.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2085345,
+  "lng": 106.8059363,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141881,
+  "slug": "batapav-coffee-and-eatery",
+  "name": "Batapav Coffee & Eatery",
+  "address": "Jl. Citayam, RT.7/RW.1, West Rawa, Kebayoran Baru, South Jakarta City, Jakarta 12180, Indonesia",
+  "rating": 4.9,
+  "ratingCount": 534,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi",
+   "outdoor-seating",
+   "takeaway",
+   "laptop-friendly",
+   "brunch",
+   "reservations",
+   "family",
+   "parking"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141881/ae4ae2c1af0eb370.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2357575,
+  "lng": 106.809406,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141913,
+  "slug": "mahato-coffee-rooftop",
+  "name": "Mahato Coffee Rooftop",
+  "address": "Jl. Kyai H. Taisir No.2 B, RT.2/RW.11, Palmerah, Kec. Palmerah, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11480, Indonesia",
+  "rating": 4.5,
+  "ratingCount": 524,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi",
+   "outdoor-seating",
+   "delivery",
+   "takeaway",
+   "live-music",
+   "laptop-friendly",
+   "brunch",
+   "reservations",
+   "family",
+   "parking"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141913/536a9eb0fab909fc.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.200128899999999,
+  "lng": 106.7876554,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141883,
+  "slug": "monarki-coffee-coffee-shop-jakarta-pusat",
+  "name": "Monarki Coffee",
+  "address": "Jl. Kb. Pala I, RT.2/RW.16, Kb. Melati, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10230, Indonesia",
+  "rating": 4.5,
+  "ratingCount": 520,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141883/2731441ee02e2ed0.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1957773,
+  "lng": 106.8140258,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141917,
+  "slug": "daisugi-coffee-ideas-and-lounge",
+  "name": "Daisugi Coffee Ideas & Lounge",
+  "address": "Jl. Cisadane No.19, RT.2/RW.4, Cikini, Menteng, Jakarta, 10330, Indonesia",
+  "rating": 4.8,
+  "ratingCount": 501,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141917/7ebdec8e5c41fd91.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.193420499999999,
+  "lng": 106.842775,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141902,
+  "slug": "bukanagara-coffee-and-roastery",
+  "name": "Bukanagara Coffee & Roastery",
+  "address": "Graha CIMB Niaga, Jl. Jenderal Sudirman, RT.5/RW.3, Senayan, Kebayoran Baru, South Jakarta City, Jakarta 12190",
+  "rating": 4.5,
+  "ratingCount": 495,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141902/b69c7f474d234f13.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.225645,
+  "lng": 106.8061012,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141878,
+  "slug": "sky-garden-cafe",
+  "name": "Sky Garden Cafe",
+  "address": "Hotel Rasuna Icon Lt. 3A, Jalan Karet Pedurenan No.3, Setiabudi, Jl. Karet Pedurenan No.3, RT.6/RW.7, Kuningan, Karet Kuningan, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12940",
+  "rating": 4.5,
+  "ratingCount": 475,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "outdoor-seating",
+   "takeaway",
+   "laptop-friendly",
+   "wheelchair",
+   "bar",
+   "brunch",
+   "reservations",
+   "family",
+   "parking"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141878/31feae65a7cd4f47.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2209049,
+  "lng": 106.829119,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 3141885,
+  "slug": "blumchen-coffee",
+  "name": "Blumchen Coffee",
+  "address": "Fairground SCBD Lot 14, Jl. Jend. Sudirman kav 52-53 No.Kav 52-53 5, RT.5/RW.3, Senayan, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12190, Indonesia",
+  "rating": 4.5,
+  "ratingCount": 436,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141885/424e317d182753e3.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2265937,
+  "lng": 106.807142,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141912,
+  "slug": "sgng-coffee-shop",
+  "name": "SGNG coffee shop",
+  "address": "Jl. K.H. Wahid Hasyim No.31c, RT.16/RW.8, Kebon Sirih, Menteng, Central Jakarta City, Jakarta 10340",
+  "rating": 4.6,
+  "ratingCount": 326,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141912/c264644cc4103538.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1867642,
+  "lng": 106.8309513,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141909,
+  "slug": "mogi-cafe-and-catering",
+  "name": "MOGI Cafe & Catering",
+  "address": "Jl. Bendungan Hilir Gg. 7 No.2, RT.4/RW.1, Bendungan Hilir, Tanah Abang, Central Jakarta City, Jakarta 10210, Indonesia",
+  "rating": 4.4,
+  "ratingCount": 136,
+  "priceRange": null,
+  "amenities": [
+   "breakfast",
+   "wifi"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141909/0ab0318430ae0a59.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2139294,
+  "lng": 106.8129418,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141901,
+  "slug": "gudda-coffee",
+  "name": "Gudda Coffee",
+  "address": "QRG2+RH4 Gudda Coffee, Parkiran Wisma Serbaguna Senayan, RT.1/RW.3, Gelora, Tanah Abang, Central Jakarta City, Jakarta 10270, Indonesia",
+  "rating": 4.7,
+  "ratingCount": 129,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating",
+   "delivery",
+   "takeaway",
+   "breakfast",
+   "laptop-friendly",
+   "reservations",
+   "parking"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141901/2701bca6df9ed4cf.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2229784,
+  "lng": 106.8014485,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 1855311,
+  "slug": "difabis-coffee-and-tea",
+  "name": "Difabis Coffee And Tea",
+  "address": "",
+  "rating": 4.9,
+  "ratingCount": 124,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1855311/e59adaee16a551e2.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2021064,
+  "lng": 106.8225246,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141896,
+  "slug": "the-cafe-menteng",
+  "name": "The Cafe Menteng",
+  "address": "Jl. Dr. Kusuma Atmaja No.59, RT.10/RW.4, Menteng, Central Jakarta City, Jakarta 10310, Indonesia",
+  "rating": 4.7,
+  "ratingCount": 103,
+  "priceRange": null,
+  "amenities": [
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141896/a842476371ed0766.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1989616,
+  "lng": 106.8253134,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141911,
+  "slug": "m88-coffee-shop",
+  "name": "M88 Coffee Shop",
+  "address": "Jl. Kb. Kacang 1 No.105, RT.12/RW.2, Kb. Kacang, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10240, Indonesia",
+  "rating": 4.8,
+  "ratingCount": 44,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141911/0e6292173177468d.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1881089,
+  "lng": 106.8204353,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141895,
+  "slug": "tiku-cafe-98",
+  "name": "Tiku Cafe 98",
+  "address": "Jl Danau Toba Pav 145, RT.7/RW.3, Bend. Hilir, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10210",
+  "rating": 4.9,
+  "ratingCount": 17,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141895/46db1dd83e803e6c.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.210233199999999,
+  "lng": 106.8117638,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 3141899,
+  "slug": "the-people-s-cafe-10310",
+  "name": "The People’s Cafe",
+  "address": "Grand Indonesia Shopping Town 1, Jl. MH Thamrin, RT.1/RW.5, Menteng, Central Jakarta City, Jakarta 10310, Indonesia",
+  "rating": 5,
+  "ratingCount": 10,
+  "priceRange": null,
+  "amenities": [
+   "bar"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/3141899/210fa4c879bf3229.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1949415,
+  "lng": 106.8199758,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855838,
+  "slug": "62-coffee-and-space",
+  "name": "+62 Coffee & Space",
+  "address": "10 Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1855838/4560fd485760738c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.1795998,
+  "lng": 106.7835099,
+  "openingHours": {
+   "fri": "08:00-01:00",
+   "mon": "08:00-01:00",
+   "sat": "08:00-01:00",
+   "sun": "08:00-01:00",
+   "thu": "08:00-01:00",
+   "tue": "08:00-01:00",
+   "wed": "08:00-01:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858600,
+  "slug": "aming-coffee",
+  "name": "Aming Coffee",
+  "address": "463 Jalan Tanjung Duren Utara IV, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1858600/4560fd485760738c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.17030272,
+  "lng": 106.78281112,
+  "openingHours": {
+   "fri": "09:00-00:00",
+   "mon": "09:00-00:00",
+   "sat": "09:00-00:00",
+   "sun": "09:00-00:00",
+   "thu": "09:00-00:00",
+   "tue": "09:00-00:00",
+   "wed": "09:00-00:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1848593,
+  "slug": "anamcara-coffee",
+  "name": "Anamcara Coffee",
+  "address": "Jalan Seha II, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.227511,
+  "lng": 106.781852,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855932,
+  "slug": "astro-boba",
+  "name": "Astro Boba",
+  "address": "11 Jalan Tanjung Duren Barat I, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1739825,
+  "lng": 106.7825763,
+  "openingHours": {
+   "fri": "11:00-22:00",
+   "mon": "11:00-22:00",
+   "sat": "11:00-22:00",
+   "sun": "11:00-22:00",
+   "thu": "11:00-22:00",
+   "tue": "11:00-22:00",
+   "wed": "11:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1846903,
+  "slug": "autokoffie",
+  "name": "AUTOKOFFIE",
+  "address": "153 Jalan Tebet Timur Dalam Raya",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2405908,
+  "lng": 106.8543759,
+  "openingHours": {
+   "fri": "11:00-23:00",
+   "mon": "11:00-23:00",
+   "sat": "11:00-23:00",
+   "sun": "11:00-23:00",
+   "thu": "11:00-23:00",
+   "tue": "11:00-23:00",
+   "wed": "11:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1854593,
+  "slug": "babah-koffie-by-kawisari",
+  "name": "Babah Koffie by Kawisari",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1346203,
+  "lng": 106.8110662,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845474,
+  "slug": "bangikopitiam",
+  "name": "BangiKopitiam",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1353738,
+  "lng": 106.8128097,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1857873,
+  "slug": "berbagai-macam-makanan",
+  "name": "berbagai macam makanan",
+  "address": "Jalan TB. Simatupang",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.291448866666667,
+  "lng": 106.8122937333333,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856020,
+  "slug": "berkala-coffee",
+  "name": "Berkala Coffee",
+  "address": "No.1 Jalan Ampera Raya, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2897778,
+  "lng": 106.817439,
+  "openingHours": {
+   "fri": "08:00-23:00",
+   "mon": "08:00-23:00",
+   "sat": "08:00-23:00",
+   "sun": "08:00-23:00",
+   "thu": "08:00-23:00",
+   "tue": "08:00-23:00",
+   "wed": "08:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850830,
+  "slug": "biggby-coffee",
+  "name": "Biggby Coffee",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2122701,
+  "lng": 106.8040043,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1850831,
+  "slug": "biggby-coffee-554513",
+  "name": "Biggby Coffee",
+  "address": "No. 21 Jl. Muara Karang Raya, Blok Z 1B, Jakarta Utara",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1160253,
+  "lng": 106.7778366,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1847310,
+  "slug": "caffe-bene-778287",
+  "name": "Caffe Bene",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2292811,
+  "lng": 106.827873,
+  "openingHours": {
+   "fri": "08:00-18:00",
+   "mon": "08:00-18:00",
+   "sat": "closed",
+   "sun": "closed",
+   "thu": "08:00-18:00",
+   "tue": "08:00-18:00",
+   "wed": "08:00-18:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855601,
+  "slug": "calf-coffee",
+  "name": "Calf Coffee",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2881036,
+  "lng": 106.8589554,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856003,
+  "slug": "calf-to-go",
+  "name": "Calf To Go",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1739138,
+  "lng": 106.784645,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844336,
+  "slug": "caribou-coffee",
+  "name": "Caribou Coffee",
+  "address": "No.52 Jalan Senopati, Senayan, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2302604,
+  "lng": 106.8040777,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1856252,
+  "slug": "cazwin-coffee-and-ice-cream",
+  "name": "Cazwin Coffee and Ice Cream",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2158581,
+  "lng": 106.8703956,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847712,
+  "slug": "cecemuwe-cafe-and-space",
+  "name": "Cecemuwe Cafe & Space",
+  "address": "6 Jalan Hang Jebat IX, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2360907,
+  "lng": 106.7933692,
+  "openingHours": {
+   "fri": "08:00-21:00",
+   "mon": "08:00-21:00",
+   "sat": "08:00-21:00",
+   "sun": "08:00-21:00",
+   "thu": "08:00-21:00",
+   "tue": "08:00-21:00",
+   "wed": "08:00-21:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1848888,
+  "slug": "c-for-cupcake-and-coffee",
+  "name": "C for cupcake and coffee",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1110755,
+  "lng": 106.7777263,
+  "openingHours": {
+   "fri": "10:00-20:00",
+   "mon": "10:00-20:00",
+   "sat": "10:00-21:00",
+   "sun": "10:00-21:00",
+   "thu": "10:00-20:00",
+   "tue": "10:00-20:00",
+   "wed": "10:00-20:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845900,
+  "slug": "chatime",
+  "name": "Chatime",
+  "address": "Jalan Tanjung Duren Raya",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1739797,
+  "lng": 106.7881287,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1846955,
+  "slug": "chatime-157167",
+  "name": "Chatime",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wheelchair",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1893698,
+  "lng": 106.7963808,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1850609,
+  "slug": "chatime-630845",
+  "name": "Chatime",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2423897,
+  "lng": 106.8555506,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-22:00",
+   "sun": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1855951,
+  "slug": "chatime-332841",
+  "name": "Chatime",
+  "address": "361 Jalan Tanjung Duren Barat I, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1855951/08e575dce107a8eb.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.1736767,
+  "lng": 106.7834943,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-22:00",
+   "sun": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1846215,
+  "slug": "chatime-binus-syahdan",
+  "name": "Chatime - BINUS Syahdan",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2007649,
+  "lng": 106.7853278,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1843452,
+  "slug": "circle-k",
+  "name": "Circle K",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2771981,
+  "lng": 106.8403006,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850954,
+  "slug": "coffee-grounds-jkt",
+  "name": "Coffee Grounds JKT",
+  "address": "4A Jl. Sunter Karya Timur Raya No.4A, Sunter Agung, Kec. Tj. Priok, Jkt Utara, Daerah Khusus Ibukota Jakarta 14350, Jakarta Utara",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1850954/c2afd3eabfed57b4.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1406513,
+  "lng": 106.8720954,
+  "openingHours": {
+   "fri": "07:30-22:00",
+   "mon": "07:30-22:00",
+   "sat": "07:30-22:00",
+   "sun": "07:30-22:00",
+   "thu": "07:30-22:00",
+   "tue": "07:30-22:00",
+   "wed": "07:30-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847634,
+  "slug": "coffeenyaa",
+  "name": "CoffeeNyaa",
+  "address": "22 Jalan U Raya",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1847634/4560fd485760738c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.2025945,
+  "lng": 106.7832276,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "closed",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844109,
+  "slug": "comic-cafe",
+  "name": "Comic Cafe",
+  "address": "No.53D Jalan Tebet Raya, Tebet, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2283462,
+  "lng": 106.8550641,
+  "openingHours": {
+   "fri": "10:00-24:00",
+   "mon": "10:00-24:00",
+   "sat": "10:00-24:00",
+   "sun": "10:00-24:00",
+   "thu": "10:00-24:00",
+   "tue": "10:00-24:00",
+   "wed": "10:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855948,
+  "slug": "cotti-coffee-332838",
+  "name": "COTTI Coffee",
+  "address": "362 Jalan Tanjung Duren Barat I, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1737017,
+  "lng": 106.7832735,
+  "openingHours": {
+   "fri": "07:00-23:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-23:00",
+   "sun": "07:00-23:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1845897,
+  "slug": "delico",
+  "name": "Delico",
+  "address": "Kantor Taman Unit A7 Dr Ide Anak Agung Gde Agung, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2311203,
+  "lng": 106.8277291,
+  "openingHours": {
+   "fri": "10:00-18:00",
+   "mon": "10:00-18:00",
+   "sat": "10:00-18:00",
+   "sun": "10:00-18:00",
+   "thu": "10:00-18:00",
+   "tue": "10:00-18:00",
+   "wed": "10:00-18:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855930,
+  "slug": "dum-dum-thai-drinks",
+  "name": "Dum Dum Thai Drinks",
+  "address": "12B Jalan Tanjung Duren Barat I, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1737138,
+  "lng": 106.782206,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844342,
+  "slug": "eat-happens-tebet",
+  "name": "Eat Happens Tebet",
+  "address": "No.2A, RT.9/RW.1 l. Tebet Utara Dalam, Tebet, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2281863,
+  "lng": 106.85525,
+  "openingHours": {
+   "fri": "16:00-23:00",
+   "mon": "16:00-23:00",
+   "sat": "16:00-23:00",
+   "sun": "16:00-23:00",
+   "thu": "16:00-23:00",
+   "tue": "16:00-23:00",
+   "wed": "16:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855883,
+  "slug": "eskopi-indonesia-tanjung-duren",
+  "name": "Eskopi Indonesia (Tanjung Duren)",
+  "address": "64 Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1855883/4560fd485760738c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.1837803,
+  "lng": 106.7835806,
+  "openingHours": {
+   "fri": "08:00-22:00",
+   "mon": "08:00-22:00",
+   "sat": "08:00-22:00",
+   "sun": "08:00-22:00",
+   "thu": "08:00-22:00",
+   "tue": "08:00-22:00",
+   "wed": "08:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847496,
+  "slug": "fika-fi-ka-kedai-kopi",
+  "name": "Fika (fi:ka) Kedai Kopi",
+  "address": "9 Jalan KH. Syahdan, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2007788,
+  "lng": 106.7833195,
+  "openingHours": {
+   "fri": "08:00-21:00",
+   "mon": "08:00-21:00",
+   "sat": "08:00-21:00",
+   "sun": "08:00-21:00",
+   "thu": "08:00-21:00",
+   "tue": "08:00-21:00",
+   "wed": "08:00-21:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856219,
+  "slug": "fore-385614",
+  "name": "Fore",
+  "address": "48A Jalan Otto Iskandar Dinata, Jakarta Timur",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2295228,
+  "lng": 106.8670536,
+  "openingHours": {
+   "fri": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-22:00",
+   "sun": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855882,
+  "slug": "fore-coffee-953783",
+  "name": "Fore Coffee",
+  "address": "9 Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1855882/ff7c02b461032f5c.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.1829741,
+  "lng": 106.7836852,
+  "openingHours": {
+   "fri": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-22:00",
+   "sun": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1848145,
+  "slug": "fore-coffee-cohive-101",
+  "name": "Fore Coffee - COHIVE 101",
+  "address": "Jalan Doktor Ide Anak Agung Gde Agung",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "delivery",
+   "plant-milk"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2263677,
+  "lng": 106.8252922,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1856309,
+  "slug": "global-bakery",
+  "name": "Global Bakery",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2222865,
+  "lng": 106.8553209,
+  "openingHours": {
+   "fri": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "sat": "09:00-21:00",
+   "sun": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858716,
+  "slug": "goyang-i-hq",
+  "name": "Goyang-i HQ",
+  "address": "5 Jalan Laksana I, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.237830219999999,
+  "lng": 106.81543462,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855013,
+  "slug": "gramasi-coffee",
+  "name": "Gramasi Coffee",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1981073,
+  "lng": 106.8413867,
+  "openingHours": {
+   "fri": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "sat": "07:00-20:00",
+   "sun": "07:00-20:00",
+   "thu": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847832,
+  "slug": "haro-coffee",
+  "name": "Haro Coffee",
+  "address": "11 Jalan Raya Kebon Seruk, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2004804,
+  "lng": 106.782708,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-22:00",
+   "sun": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1851369,
+  "slug": "harris-cafe",
+  "name": "HARRIS Cafe",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2228278,
+  "lng": 106.8479191,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847337,
+  "slug": "haus",
+  "name": "Haus!",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.200538,
+  "lng": 106.7876233,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850630,
+  "slug": "haus-560046",
+  "name": "Haus!",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.227831,
+  "lng": 106.8560886,
+  "openingHours": {
+   "fri": "10:00-24:00",
+   "mon": "10:00-24:00",
+   "sat": "10:00-24:00",
+   "sun": "10:00-24:00",
+   "thu": "10:00-24:00",
+   "tue": "10:00-24:00",
+   "wed": "10:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1857932,
+  "slug": "hong-kong-cafe",
+  "name": "Hong Kong Cafe",
+  "address": "5 Jalan Sunda, Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.18885598,
+  "lng": 106.82465662,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1849932,
+  "slug": "ikea-cafe",
+  "name": "IKEA Café",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1773879,
+  "lng": 106.7932013,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1858313,
+  "slug": "inspiring-koffie-place",
+  "name": "Inspiring Koffie Place",
+  "address": "23 Jalan Majapahit, Central Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1695919,
+  "lng": 106.8200025,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1851106,
+  "slug": "janji-jiwa-083865",
+  "name": "Janji Jiwa",
+  "address": "57D Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1740589,
+  "lng": 106.7837461,
+  "openingHours": {
+   "fri": "07:00-23:00",
+   "mon": "07:00-23:00",
+   "sat": "07:00-23:00",
+   "sun": "07:00-23:00",
+   "thu": "07:00-23:00",
+   "tue": "07:00-23:00",
+   "wed": "07:00-23:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1848223,
+  "slug": "kakatuwa-cofee-and-drinks",
+  "name": "Kakatuwa Cofee & Drinks",
+  "address": "KAV 03 Jalan Hajjah R. Rasuna Said, jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2331642,
+  "lng": 106.8323775,
+  "openingHours": {
+   "fri": "10:00-19:00",
+   "mon": "10:00-19:00",
+   "sat": "10:00-19:00",
+   "sun": "10:00-19:00",
+   "thu": "10:00-19:00",
+   "tue": "10:00-19:00",
+   "wed": "10:00-19:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858519,
+  "slug": "kaneel-cafe",
+  "name": "Kaneel Cafe",
+  "address": "12 Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.18324974,
+  "lng": 106.7832841,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858518,
+  "slug": "kataru",
+  "name": "Kataru",
+  "address": "15A Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1858518/4560fd485760738c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.17988572,
+  "lng": 106.7834932,
+  "openingHours": {
+   "fri": "10:00-01:00",
+   "mon": "10:00-01:00",
+   "sat": "10:00-01:00",
+   "sun": "10:00-01:00",
+   "thu": "10:00-01:00",
+   "tue": "10:00-01:00",
+   "wed": "10:00-01:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1853918,
+  "slug": "kedai-abbah-slowbrew-coffee-and-tea",
+  "name": "Kedai Abbah Slowbrew Coffee & Tea",
+  "address": "Jalan Duren Tiga Timur, Pancoran, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2542928,
+  "lng": 106.8496929,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858687,
+  "slug": "kedai-jatam",
+  "name": "Kedai JATAM",
+  "address": "38 Jalan Palapa XIX, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.289719733333333,
+  "lng": 106.8381427666666,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847587,
+  "slug": "kedai-kopi-kulo",
+  "name": "Kedai Kopi Kulo",
+  "address": "1B Jalan Anggrek Cakra, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.20228,
+  "lng": 106.7823934,
+  "openingHours": {
+   "fri": "09:00-21:30",
+   "mon": "09:00-21:30",
+   "sat": "09:00-21:30",
+   "sun": "09:00-21:30",
+   "thu": "09:00-21:30",
+   "tue": "09:00-21:30",
+   "wed": "09:00-21:30"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847581,
+  "slug": "keep-on",
+  "name": "Keep On",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1876679,
+  "lng": 106.7770461,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-23:00",
+   "sun": "09:00-23:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858601,
+  "slug": "kiku-cafe",
+  "name": "Kiku Cafe",
+  "address": "469 Jalan Tanjung Duren Utara IV, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.16967846,
+  "lng": 106.7828056,
+  "openingHours": {
+   "fri": "08:00-21:30",
+   "mon": "08:00-21:30",
+   "sat": "08:00-21:30",
+   "sun": "08:00-21:30",
+   "thu": "08:00-21:30",
+   "tue": "08:00-21:30",
+   "wed": "08:00-21:30"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1848461,
+  "slug": "kopi-aceh-karim",
+  "name": "KOPI ACEH KARIM",
+  "address": "Jalan Radio Dalam, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2523182,
+  "lng": 106.7911084,
+  "openingHours": {
+   "fri": "08:00-23:00",
+   "mon": "08:00-23:00",
+   "sat": "08:00-23:00",
+   "sun": "08:00-23:00",
+   "thu": "08:00-23:00",
+   "tue": "08:00-23:00",
+   "wed": "08:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855966,
+  "slug": "kopi-domu",
+  "name": "Kopi Domu",
+  "address": "223C Jalan Tanjung Duren Utara IV, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1855966/4560fd485760738c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.1720096,
+  "lng": 106.7831813,
+  "openingHours": {
+   "fri": "07:00-02:00",
+   "mon": "07:00-02:00",
+   "sat": "07:00-02:00",
+   "sun": "07:00-02:00",
+   "thu": "07:00-02:00",
+   "tue": "07:00-02:00",
+   "wed": "07:00-02:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1853860,
+  "slug": "kopi-kenangan-685513",
+  "name": "Kopi Kenangan",
+  "address": "68 Jalan Pangeran Antasari, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "roasts-on-site",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1853860/a86160a00f9dd63e.jpg",
+    "alt": null
+   }
+  ],
+  "lat": -6.2653271,
+  "lng": 106.8082843,
+  "openingHours": {
+   "fri": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-22:00",
+   "sun": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1856255,
+  "slug": "kopi-kenangan-matraman",
+  "name": "Kopi Kenangan Matraman",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2134444,
+  "lng": 106.8611402,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855904,
+  "slug": "kopi-langkah",
+  "name": "Kopi Langkah",
+  "address": "98C Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1855904/4560fd485760738c.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.1769124,
+  "lng": 106.7834961,
+  "openingHours": {
+   "fri": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-22:00",
+   "sun": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1854682,
+  "slug": "kopi-leren",
+  "name": "Kopi Leren",
+  "address": "22 Jalan Sunan Drajad",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1958621,
+  "lng": 106.8951994,
+  "openingHours": {
+   "fri": "08:00-23:00",
+   "mon": "08:00-23:00",
+   "sat": "08:00-23:00",
+   "sun": "08:00-23:00",
+   "thu": "08:00-23:00",
+   "tue": "08:00-23:00",
+   "wed": "08:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1854961,
+  "slug": "kopi-maut-tanpa-sianida-kmts",
+  "name": "Kopi Maut Tanpa Sianida (KMTS)",
+  "address": "1 Jalan Cempaka Putih Tengah XXVII, Central Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1759595,
+  "lng": 106.8720828,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850970,
+  "slug": "kopi-nako",
+  "name": "Kopi Nako",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wheelchair"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2262951,
+  "lng": 106.8191707,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858229,
+  "slug": "kopitagram-centang-biru-647471",
+  "name": "Kopitagram Centang Biru",
+  "address": "Jalan Karet Sawah I, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.221737979999999,
+  "lng": 106.8187586,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845998,
+  "slug": "kopitiam-88",
+  "name": "Kopitiam 88",
+  "address": "Jalan Kusuma I F",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1498622,
+  "lng": 106.7800385,
+  "openingHours": {
+   "fri": "06:00-14:00",
+   "mon": "06:00-14:00",
+   "sat": "06:00-14:00",
+   "sun": "06:00-14:00",
+   "thu": "06:00-14:00",
+   "tue": "06:00-14:00",
+   "wed": "06:00-14:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847123,
+  "slug": "kopi-wolu",
+  "name": "Kopi Wolu",
+  "address": "51-52, Jakarta Pusat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2023619,
+  "lng": 106.8007785,
+  "openingHours": {
+   "fri": "08:00-18:00",
+   "mon": "08:00-18:00",
+   "sat": "closed",
+   "sun": "closed",
+   "thu": "08:00-18:00",
+   "tue": "08:00-18:00",
+   "wed": "08:00-18:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1860126,
+  "slug": "koup",
+  "name": "KOUP!",
+  "address": "11 Jalan Tebet Timur Dalam Raya, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2364703,
+  "lng": 106.85683908,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-22:00",
+   "sun": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847912,
+  "slug": "kreasi-kopi-nusantara",
+  "name": "Kreasi Kopi Nusantara",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2014334,
+  "lng": 106.7825461,
+  "openingHours": {
+   "fri": "09:00-23:00",
+   "mon": "09:00-23:00",
+   "sat": "09:00-23:00",
+   "sun": "09:00-23:00",
+   "thu": "09:00-23:00",
+   "tue": "09:00-23:00",
+   "wed": "09:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844337,
+  "slug": "kung-fu-tea",
+  "name": "Kung Fu Tea",
+  "address": "4 Jl. Komplek Green Ville blok B2, Kebon Jeruk, West Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1695519,
+  "lng": 106.7720808,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1858605,
+  "slug": "lapis-lapis",
+  "name": "Lapis-Lapis",
+  "address": "Jalan Danau Agung 2",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.144246799999999,
+  "lng": 106.8654976,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845414,
+  "slug": "la-terrasse",
+  "name": "La Terrasse",
+  "address": "1A Cipinang Cempedak II, Jatinegara",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.237344,
+  "lng": 106.870225,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855837,
+  "slug": "lekker-dan-kopi-by-lekker-story",
+  "name": "Lekker Dan Kopi By Lekker Story",
+  "address": "17B Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1802642,
+  "lng": 106.7835387,
+  "openingHours": {
+   "fri": "10:00-01:00",
+   "mon": "10:00-01:00",
+   "sat": "10:00-01:00",
+   "sun": "10:00-01:00",
+   "thu": "10:00-01:00",
+   "tue": "10:00-01:00",
+   "wed": "10:00-01:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850967,
+  "slug": "liberica",
+  "name": "Liberica",
+  "address": "Jalan Haji Agus Salim",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "delivery"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1815091,
+  "lng": 106.8247437,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1846765,
+  "slug": "lime-cafe-and-bar",
+  "name": "Lime Café & Bar",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2272552,
+  "lng": 106.8195651,
+  "openingHours": {
+   "fri": "06:00-22:00",
+   "mon": "06:00-22:00",
+   "sat": "06:00-22:00",
+   "sun": "06:00-22:00",
+   "thu": "06:00-22:00",
+   "tue": "06:00-22:00",
+   "wed": "06:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847719,
+  "slug": "lugu-kopi",
+  "name": "Lugu Kopi",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2036877,
+  "lng": 106.7828334,
+  "openingHours": {
+   "fri": "09:00-23:00",
+   "mon": "09:00-23:00",
+   "sat": "09:00-23:00",
+   "sun": "09:00-23:00",
+   "thu": "09:00-23:00",
+   "tue": "09:00-23:00",
+   "wed": "09:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858261,
+  "slug": "makkanya-coffee",
+  "name": "Makkanya Coffee",
+  "address": "75 Jalan Cempaka Putih Tengah XXX, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.171768579999999,
+  "lng": 106.87311472,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1853797,
+  "slug": "mamamiel-kitchen",
+  "name": "mamamiel_kitchen",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2423835,
+  "lng": 106.7894558,
+  "openingHours": {
+   "fri": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "sat": "09:00-21:00",
+   "sun": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844904,
+  "slug": "maxx-coffee",
+  "name": "Maxx Coffee",
+  "address": "Kemang Village Lantai 3 – A1, Kemang, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2615974,
+  "lng": 106.8125358,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855875,
+  "slug": "menantea-tanjung-duren",
+  "name": "Menantea (Tanjung Duren)",
+  "address": "119 Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1792538,
+  "lng": 106.7838253,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850503,
+  "slug": "mixue-718276",
+  "name": "Mixue",
+  "address": "22 Jalan Epicentrum Utama Raya, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2209654,
+  "lng": 106.8331498,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1850528,
+  "slug": "mixue-tebet",
+  "name": "Mixue Tebet",
+  "address": "tebet raya no 55, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2277059,
+  "lng": 106.8550896,
+  "openingHours": {
+   "fri": "10:00-21:00",
+   "mon": "10:00-21:00",
+   "sat": "10:00-21:00",
+   "sun": "10:00-21:00",
+   "thu": "10:00-21:00",
+   "tue": "10:00-21:00",
+   "wed": "10:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1855079,
+  "slug": "mokka",
+  "name": "Mokka",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1862503,
+  "lng": 106.822799,
+  "openingHours": {
+   "fri": "08:00-20:00",
+   "mon": "08:00-20:00",
+   "sat": "08:00-20:00",
+   "sun": "08:00-20:00",
+   "thu": "08:00-20:00",
+   "tue": "08:00-20:00",
+   "wed": "08:00-20:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855928,
+  "slug": "molek-pisang-kopi",
+  "name": "Molek Pisang Kopi",
+  "address": "10 Jalan Tanjung Duren Barat I, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1737017,
+  "lng": 106.7818812,
+  "openingHours": {
+   "fri": "10:00-23:00",
+   "mon": "10:00-23:00",
+   "sat": "10:00-23:00",
+   "sun": "10:00-23:00",
+   "thu": "10:00-23:00",
+   "tue": "10:00-23:00",
+   "wed": "10:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844635,
+  "slug": "mouse-coffee",
+  "name": "Mouse Coffee",
+  "address": "43 Jalan Hayam Wuruk",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1594407,
+  "lng": 106.8193203,
+  "openingHours": {
+   "fri": "09:00-04:00",
+   "mon": "09:00-04:00",
+   "sat": "09:00-04:00",
+   "sun": "09:00-04:00",
+   "thu": "09:00-04:00",
+   "tue": "09:00-04:00",
+   "wed": "09:00-04:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1857210,
+  "slug": "mustly-coffee",
+  "name": "Mustly Coffee",
+  "address": "BB11 Komplek Taman Harapan Indah, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1442544,
+  "lng": 106.7877003,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1857207,
+  "slug": "mustly-coffee-tebet",
+  "name": "Mustly Coffee Tebet",
+  "address": "43C Jalan Tebet Raya, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2286596,
+  "lng": 106.8544085,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845655,
+  "slug": "neighbor",
+  "name": "Neighbor",
+  "address": "72 Jalan HOS Cokroaminoto",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.195661,
+  "lng": 106.828576,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-22:00",
+   "sun": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850971,
+  "slug": "new-batavia-cafe",
+  "name": "New Batavia Cafe",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.134113,
+  "lng": 106.8135548,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "07:00-23:00",
+   "sun": "07:00-23:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850892,
+  "slug": "nineteen-grams-coffee",
+  "name": "Nineteen Grams Coffee",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1875381,
+  "lng": 106.7771421,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-23:00",
+   "sun": "09:00-23:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858215,
+  "slug": "nyeger-and-toast",
+  "name": "Nyeger' & Toast",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.22687986,
+  "lng": 106.84408922,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847672,
+  "slug": "oh-la-la-cafe",
+  "name": "Oh La La Cafe",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2235393,
+  "lng": 106.8453665,
+  "openingHours": {
+   "fri": "09:00-22:00",
+   "mon": "09:00-22:00",
+   "sat": "09:00-22:00",
+   "sun": "09:00-22:00",
+   "thu": "09:00-22:00",
+   "tue": "09:00-22:00",
+   "wed": "09:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845334,
+  "slug": "oldtown-white-coffee",
+  "name": "OldTown White Coffee",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.146867,
+  "lng": 106.8182327,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1858607,
+  "slug": "onni-house",
+  "name": "ONNI House",
+  "address": "242 Jalan Tanjung Duren Utara V, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.173081000000001,
+  "lng": 106.78133474,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856031,
+  "slug": "poly-board-games-cafe",
+  "name": "Poly Board Games Cafe",
+  "address": "8 Jalan Jati Murni",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2847023,
+  "lng": 106.8292789,
+  "openingHours": {
+   "fri": "11:00-21:00",
+   "mon": "11:00-21:00",
+   "sat": "11:00-21:00",
+   "sun": "11:00-21:00",
+   "thu": "11:00-21:00",
+   "tue": "11:00-21:00",
+   "wed": "11:00-21:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847598,
+  "slug": "pom-pom-thai-tea-pakembangan-palmerah",
+  "name": "Pom Pom Thai Tea Pakembangan - Palmerah",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2041587,
+  "lng": 106.7930008,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1860063,
+  "slug": "pouter-coffee",
+  "name": "Pouter Coffee",
+  "address": "107a Jalan Tebet Timur Dalam Raya",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.236965059999999,
+  "lng": 106.85713994,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1861316,
+  "slug": "pukul-satu-kopi",
+  "name": "Pukul Satu Kopi",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.196711800000001,
+  "lng": 106.88780296,
+  "openingHours": {
+   "fri": "07:00-01:00",
+   "mon": "07:00-01:00",
+   "sat": "07:00-01:00",
+   "sun": "closed",
+   "thu": "07:00-01:00",
+   "tue": "07:00-01:00",
+   "wed": "07:00-01:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856329,
+  "slug": "ropang-kebut-harapan-mulya",
+  "name": "Ropang Kebut Harapan Mulya",
+  "address": "Jalan Cempaka Wangi II",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1679462,
+  "lng": 106.8567414,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856006,
+  "slug": "roti-bakar-69",
+  "name": "Roti Bakar 69",
+  "address": "52 Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1739384,
+  "lng": 106.7840257,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1851180,
+  "slug": "rotiboy",
+  "name": "Rotiboy",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1776406,
+  "lng": 106.7926819,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845992,
+  "slug": "roti-o",
+  "name": "Roti'O",
+  "address": "92-94 Jalan Aipda K. S. Tubun",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wheelchair"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1927676,
+  "lng": 106.8037369,
+  "openingHours": {
+   "fri": "10:00-21:00",
+   "mon": "10:00-21:00",
+   "sat": "10:00-21:00",
+   "sun": "10:00-21:00",
+   "thu": "10:00-21:00",
+   "tue": "10:00-21:00",
+   "wed": "10:00-21:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856234,
+  "slug": "roti-romi-rawa-belong",
+  "name": "Roti Romi Rawa Belong",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2067643,
+  "lng": 106.7830145,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858387,
+  "slug": "rumah-kopi-sabit",
+  "name": "Rumah Kopi Sabit",
+  "address": "Jalan Komodor Halim Perdana Kusuma, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2667443,
+  "lng": 106.8817681,
+  "openingHours": {
+   "fri": "10:00-23:00",
+   "mon": "10:00-23:00",
+   "sat": "10:00-23:00",
+   "sun": "10:00-23:00",
+   "thu": "10:00-23:00",
+   "tue": "10:00-23:00",
+   "wed": "10:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1848779,
+  "slug": "sajiwa-coffee-and-tea",
+  "name": "Sajiwa Coffee & Tea",
+  "address": "41 Jalan Halimun Raya, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.208207,
+  "lng": 106.8325878,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850018,
+  "slug": "selawaktu-coffee",
+  "name": "Selawaktu Coffee",
+  "address": "126 Jalan Tebet Timur Dalam Raya, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2355017,
+  "lng": 106.8571075,
+  "openingHours": {
+   "fri": "10:00-00:00",
+   "mon": "10:00-00:00",
+   "sat": "10:00-00:00",
+   "sun": "10:00-00:00",
+   "thu": "10:00-00:00",
+   "tue": "10:00-00:00",
+   "wed": "10:00-00:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858297,
+  "slug": "setjangkir-slow-bar",
+  "name": "Setjangkir Slow Bar",
+  "address": "Jalan Mampang Prapatan IV, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.245046700000001,
+  "lng": 106.82845038,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858517,
+  "slug": "seven-sumatra-beans",
+  "name": "Seven Sumatra Beans",
+  "address": "196 Jalan Tanjung Duren Timur VI, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.18229882,
+  "lng": 106.786105,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1848151,
+  "slug": "shisha-cafe-menteng",
+  "name": "Shisha Cafe Menteng",
+  "address": "No.79 Plasa Menteng, Jl. HOS. Cokroaminoto No.79, RW.5, Menteng, Central Jakarta City, Jakarta 10310, Central Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1968987,
+  "lng": 106.8287768,
+  "openingHours": {
+   "fri": "10:00-23:00",
+   "mon": "10:00-23:00",
+   "sat": "10:00-23:00",
+   "sun": "10:00-23:00",
+   "thu": "10:00-23:00",
+   "tue": "10:00-23:00",
+   "wed": "10:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1848150,
+  "slug": "shisha-cafe-semanggi",
+  "name": "Shisha Cafe Semanggi",
+  "address": "No.7, RT.5/RW.4, l. Gatot Subroto No.7, RT.5/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan,, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2217975,
+  "lng": 106.8152486,
+  "openingHours": {
+   "fri": "10:00-23:00",
+   "mon": "10:00-23:00",
+   "sat": "10:00-23:00",
+   "sun": "10:00-23:00",
+   "thu": "10:00-23:00",
+   "tue": "10:00-23:00",
+   "wed": "10:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1844051,
+  "slug": "starbucks-980392",
+  "name": "Starbucks",
+  "address": "Jalan Letjen. S. Parman",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.189867,
+  "lng": 106.7985765,
+  "openingHours": {
+   "fri": "10:00-21:00",
+   "mon": "10:00-21:00",
+   "sat": "10:00-21:00",
+   "sun": "10:00-21:00",
+   "thu": "10:00-21:00",
+   "tue": "10:00-21:00",
+   "wed": "10:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1844315,
+  "slug": "starbucks-203424",
+  "name": "Starbucks",
+  "address": "25 Jl. Tomang Raya, Tomang, Grogol petamburan, West Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1772243,
+  "lng": 106.7993695,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1844373,
+  "slug": "starbucks-888659",
+  "name": "Starbucks",
+  "address": "Jalan Hayam Wuruk, West Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1520673,
+  "lng": 106.8176352,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1844374,
+  "slug": "starbucks-889867",
+  "name": "Starbucks",
+  "address": "Jl. Tanah Abang II No.76, Central Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.175383,
+  "lng": 106.8122042,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1844963,
+  "slug": "starbucks-364822",
+  "name": "Starbucks",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1075652,
+  "lng": 106.7793256,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1845475,
+  "slug": "starbucks-748326",
+  "name": "Starbucks",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.137492,
+  "lng": 106.8145021,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "09:00-21:00",
+   "sun": "09:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1845756,
+  "slug": "starbucks-366307",
+  "name": "Starbucks",
+  "address": "56 Jalan Barito II, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.246386,
+  "lng": 106.7942813,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1846317,
+  "slug": "starbucks-192486",
+  "name": "Starbucks",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wheelchair",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2021083,
+  "lng": 106.7810279,
+  "openingHours": {
+   "fri": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "sat": "10:00-17:00",
+   "sun": "closed",
+   "thu": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1846711,
+  "slug": "starbucks-576388",
+  "name": "Starbucks",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2278596,
+  "lng": 106.8256635,
+  "openingHours": {
+   "fri": "06:30-23:00",
+   "mon": "06:30-22:30",
+   "sat": "07:00-23:00",
+   "sun": "08:00-22:00",
+   "thu": "06:30-22:30",
+   "tue": "06:30-22:30",
+   "wed": "06:30-22:30"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1846733,
+  "slug": "starbucks-775446",
+  "name": "Starbucks",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2102133,
+  "lng": 106.8505391,
+  "openingHours": {
+   "fri": "06:00-21:00",
+   "mon": "06:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "06:00-21:00",
+   "tue": "06:00-21:00",
+   "wed": "06:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1858205,
+  "slug": "starbucks-355927",
+  "name": "Starbucks",
+  "address": "12 Jalan Kemang Raya, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.25776648,
+  "lng": 106.81482384,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1858617,
+  "slug": "starbucks-128242",
+  "name": "Starbucks",
+  "address": "10 Jalan Rambutan Barat I, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1740282,
+  "lng": 106.78026348,
+  "openingHours": {
+   "fri": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-22:00",
+   "sun": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1851107,
+  "slug": "sudutsatu-cafe",
+  "name": "Sudutsatu Cafe",
+  "address": "1C Jalan Tanjung Duren Barat I, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1740194,
+  "lng": 106.7800426,
+  "openingHours": {
+   "fri": "10:00-21:30",
+   "mon": "10:00-21:30",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-21:30",
+   "tue": "10:00-21:30",
+   "wed": "10:00-21:30"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1846724,
+  "slug": "sudut-sedjenak-tebet",
+  "name": "Sudut Sedjenak - Tebet",
+  "address": "188 Jalan Dokter Saharjo, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2227388,
+  "lng": 106.846999,
+  "openingHours": {
+   "fri": "09:00-21:00",
+   "mon": "09:00-21:00",
+   "sat": "09:00-21:00",
+   "sun": "09:00-21:00",
+   "thu": "09:00-21:00",
+   "tue": "09:00-21:00",
+   "wed": "09:00-21:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1847608,
+  "slug": "tamtam-thai-tea",
+  "name": "TamTam Thai Tea",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.200849,
+  "lng": 106.7840356,
+  "openingHours": {
+   "fri": "10:30-22:00",
+   "mon": "10:30-22:00",
+   "sat": "10:30-22:00",
+   "sun": "10:30-22:00",
+   "thu": "10:30-22:00",
+   "tue": "10:30-22:00",
+   "wed": "10:30-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1850972,
+  "slug": "tanamera",
+  "name": "Tanamera",
+  "address": "Kav 52-53 Jalan Jenderal Sudirman, South Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating",
+   "wheelchair",
+   "delivery",
+   "bar",
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [
+   {
+    "r2Key": "venues/1850972/4a562be468c8bc5e.png",
+    "alt": null
+   }
+  ],
+  "lat": -6.2236254,
+  "lng": 106.8096599,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1844021,
+  "slug": "tanamera-coffee",
+  "name": "Tanamera Coffee",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "delivery",
+   "bar",
+   "breakfast"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1955736,
+  "lng": 106.8168132,
+  "openingHours": {
+   "fri": "07:00-20:00",
+   "mon": "07:00-20:00",
+   "sat": "07:00-20:00",
+   "sun": "07:00-20:00",
+   "thu": "07:00-20:00",
+   "tue": "07:00-20:00",
+   "wed": "07:00-20:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1847566,
+  "slug": "tanoniha-coffee-shelter",
+  "name": "Tanoniha Coffee Shelter",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.230363,
+  "lng": 106.8215947,
+  "openingHours": {
+   "fri": "08:00-22:00",
+   "mon": "08:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "closed",
+   "thu": "08:00-22:00",
+   "tue": "08:00-22:00",
+   "wed": "08:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1845895,
+  "slug": "temoe-santai",
+  "name": "Temoe Santai",
+  "address": "Jalan Asia Afrika",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2276088,
+  "lng": 106.7986514,
+  "openingHours": {
+   "fri": "08:00-20:00",
+   "mon": "08:00-20:00",
+   "sat": "08:00-20:00",
+   "sun": "08:00-20:00",
+   "thu": "08:00-20:00",
+   "tue": "08:00-20:00",
+   "wed": "08:00-20:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1846620,
+  "slug": "tess",
+  "name": "Tess",
+  "address": "123 abc, Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2546318,
+  "lng": 106.8238076,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1846216,
+  "slug": "the-coffee-bean-and-tea-leaf-702358",
+  "name": "The Coffee Bean & Tea Leaf",
+  "address": "Jalan Daan Mogot",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wheelchair",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1663337,
+  "lng": 106.7852894,
+  "openingHours": {
+   "fri": "08:00-21:30",
+   "mon": "08:00-21:30",
+   "sat": "08:00-19:30",
+   "sun": "08:00-19:30",
+   "thu": "08:00-21:30",
+   "tue": "08:00-21:30",
+   "wed": "08:00-21:30"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1845936,
+  "slug": "the-people-s-cafe",
+  "name": "The People's Cafe",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1764583,
+  "lng": 106.7910485,
+  "openingHours": {
+   "fri": "10:00-22:00",
+   "mon": "10:00-22:00",
+   "sat": "10:00-22:00",
+   "sun": "10:00-22:00",
+   "thu": "10:00-22:00",
+   "tue": "10:00-22:00",
+   "wed": "10:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858608,
+  "slug": "titik-koma",
+  "name": "Titik Koma",
+  "address": "246 Jalan Tanjung Duren Utara V, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "takeaway",
+   "bar",
+   "plant-milk"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.17314064,
+  "lng": 106.78088738,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 1847429,
+  "slug": "tjikini",
+  "name": "Tjikini",
+  "address": "17 Jalan Cikini Raya",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "reservations"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1876938,
+  "lng": 106.8367507,
+  "openingHours": {
+   "fri": "07:00-23:00",
+   "mon": "07:00-23:00",
+   "sat": "07:00-23:00",
+   "sun": "07:00-23:00",
+   "thu": "07:00-23:00",
+   "tue": "07:00-23:00",
+   "wed": "07:00-23:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1853721,
+  "slug": "toko-kopi-tuku-blok-m",
+  "name": "Toko Kopi TUKU - Blok M",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2439142,
+  "lng": 106.7997041,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853711,
+  "slug": "toko-kopi-tuku-cipete",
+  "name": "Toko Kopi TUKU - Cipete",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2776487,
+  "lng": 106.8014764,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1855743,
+  "slug": "toko-kopi-tuku-fatmawati-online-delivery-only",
+  "name": "Toko Kopi TUKU - Fatmawati (Online Delivery Only)",
+  "address": "26 Jalan Abdul Majid Raya, Jakarta Selatan",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "delivery"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2660875,
+  "lng": 106.8083052,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853712,
+  "slug": "toko-kopi-tuku-gbk-senayan",
+  "name": "Toko Kopi TUKU - GBK Senayan",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2218904,
+  "lng": 106.8045591,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1854067,
+  "slug": "toko-kopi-tuku-jdc",
+  "name": "Toko Kopi TUKU - JDC",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2019945,
+  "lng": 106.8008289,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853720,
+  "slug": "toko-kopi-tuku-kemang",
+  "name": "Toko Kopi TUKU - Kemang",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "outdoor-seating",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.262392,
+  "lng": 106.8160957,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853716,
+  "slug": "toko-kopi-tuku-kemanggisan",
+  "name": "Toko Kopi TUKU - Kemanggisan",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1937561,
+  "lng": 106.7820373,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1854090,
+  "slug": "toko-kopi-tuku-mrt-dukuh-atas",
+  "name": "Toko Kopi TUKU - MRT, Dukuh Atas",
+  "address": "1 Jalan Kendal, Central Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2020473,
+  "lng": 106.8222783,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853717,
+  "slug": "toko-kopi-tuku-pasar-santa",
+  "name": "Toko Kopi TUKU - Pasar Santa",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2400964,
+  "lng": 106.8120106,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853719,
+  "slug": "toko-kopi-tuku-sabang",
+  "name": "Toko Kopi TUKU - Sabang",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1849421,
+  "lng": 106.8251086,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853718,
+  "slug": "toko-kopi-tuku-spbu-bp-minangkabau",
+  "name": "Toko Kopi TUKU - SPBU bp Minangkabau",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2127151,
+  "lng": 106.8438024,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1853713,
+  "slug": "toko-kopi-tuku-spbu-bp-simprug",
+  "name": "Toko Kopi TUKU - SPBU bp Simprug",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2314175,
+  "lng": 106.7895611,
+  "openingHours": {
+   "fri": "07:00-21:00",
+   "mon": "07:00-21:00",
+   "sat": "07:00-21:00",
+   "sun": "07:00-21:00",
+   "thu": "07:00-21:00",
+   "tue": "07:00-21:00",
+   "wed": "07:00-21:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1847126,
+  "slug": "tomoro-coffee",
+  "name": "TOMORO Coffee",
+  "address": "431B Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wheelchair",
+   "takeaway"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1823879,
+  "lng": 106.7837509,
+  "openingHours": null,
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1855987,
+  "slug": "tomoro-coffee-619897",
+  "name": "TOMORO Coffee",
+  "address": "351 Jalan Tanjung Duren Raya, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "takeaway",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1736258,
+  "lng": 106.7844257,
+  "openingHours": {
+   "fri": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-22:00",
+   "sun": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": true,
+  "specialty": false
+ },
+ {
+  "id": 1850966,
+  "slug": "vilo-gelato",
+  "name": "Vilo Gelato",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating",
+   "delivery"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1753747,
+  "lng": 106.8028877,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": true
+ },
+ {
+  "id": 1858623,
+  "slug": "vyf-coffee",
+  "name": "Vyf Coffee",
+  "address": "blok C5 no. 32 Jalan Bisma 14, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.130916139999999,
+  "lng": 106.86838314,
+  "openingHours": {
+   "fri": "09:00-18:00",
+   "mon": "09:00-18:00",
+   "sat": "09:00-18:00",
+   "sun": "09:00-18:00",
+   "thu": "09:00-18:00",
+   "tue": "09:00-18:00",
+   "wed": "09:00-18:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855887,
+  "slug": "wah",
+  "name": "WAH!",
+  "address": "2A Jalan Tanjung Duren Barat VI, Jakarta Barat",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.1821116,
+  "lng": 106.7832621,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856315,
+  "slug": "warkop-alpid",
+  "name": "Warkop Alpid",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2637964,
+  "lng": 106.8837162,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1849900,
+  "slug": "warkop-jeruk-purut",
+  "name": "Warkop Jeruk Purut",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2796558,
+  "lng": 106.8158326,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1853786,
+  "slug": "warkop-manunggal-17",
+  "name": "Warkop Manunggal 17",
+  "address": "Jalan Albaidho, Jakarta Timur",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.2976049,
+  "lng": 106.8971255,
+  "openingHours": {
+   "fri": "00:00-24:00",
+   "mon": "00:00-24:00",
+   "sat": "00:00-24:00",
+   "sun": "00:00-24:00",
+   "thu": "00:00-24:00",
+   "tue": "00:00-24:00",
+   "wed": "00:00-24:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1856236,
+  "slug": "warkop-medan-di-jakarta-rawa-belong",
+  "name": "Warkop Medan di Jakarta - Rawa Belong",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.210753,
+  "lng": 106.7833373,
+  "openingHours": {
+   "fri": "08:00-02:00",
+   "mon": "08:00-02:00",
+   "sat": "08:00-02:00",
+   "sun": "08:00-02:00",
+   "thu": "08:00-02:00",
+   "tue": "08:00-02:00",
+   "wed": "08:00-02:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1851457,
+  "slug": "warung-indomie-warmindo",
+  "name": "warung indomie (Warmindo)",
+  "address": "3 Jalan Pluit Dalam, DKI Jakarta",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi",
+   "outdoor-seating"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1285541,
+  "lng": 106.7956994,
+  "openingHours": {
+   "fri": "10:00-20:00",
+   "mon": "10:00-20:00",
+   "sat": "10:00-20:00",
+   "sun": "10:00-20:00",
+   "thu": "10:00-20:00",
+   "tue": "10:00-20:00",
+   "wed": "10:00-20:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1858163,
+  "slug": "warung-pancong",
+  "name": "Warung Pancong",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.23282196,
+  "lng": 106.86259238,
+  "openingHours": null,
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1846000,
+  "slug": "warunk-upnormal",
+  "name": "Warunk UPNormal",
+  "address": "Jalan DR Susilo",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [
+   "wifi"
+  ],
+  "featured": false,
+  "images": [],
+  "lat": -6.1659002,
+  "lng": 106.7942845,
+  "openingHours": {
+   "fri": "10:00-01:00",
+   "mon": "10:00-01:00",
+   "sat": "10:00-01:00",
+   "sun": "10:00-01:00",
+   "thu": "10:00-01:00",
+   "tue": "10:00-01:00",
+   "wed": "10:00-01:00"
+  },
+  "isChain": false,
+  "specialty": false
+ },
+ {
+  "id": 1855189,
+  "slug": "way-of-evergreen",
+  "name": "Way of Evergreen",
+  "address": "",
+  "rating": null,
+  "ratingCount": null,
+  "priceRange": null,
+  "amenities": [],
+  "featured": false,
+  "images": [],
+  "lat": -6.2194403,
+  "lng": 106.8183587,
+  "openingHours": {
+   "fri": "07:00-22:00",
+   "mon": "07:00-22:00",
+   "sat": "07:00-22:00",
+   "sun": "07:00-22:00",
+   "thu": "07:00-22:00",
+   "tue": "07:00-22:00",
+   "wed": "07:00-22:00"
+  },
+  "isChain": false,
+  "specialty": false
+ }
+]

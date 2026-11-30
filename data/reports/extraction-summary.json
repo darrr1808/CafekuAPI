@@ -1,0 +1,364 @@
+{
+ "generated_at": "2026-11-23T02:57:43+07:00",
+ "city": "jakarta",
+ "directory_url": "https://worldcafemap.com/en/indonesia/jakarta",
+ "discovery": {
+  "total_venues_discovered": 194,
+  "total_profile_urls_collected": 194,
+  "hubs": {
+   "civic_area_hubs": 4,
+   "landmark_hubs": 16,
+   "category_and_attribute_hubs": 10,
+   "total": 30
+  }
+ },
+ "extraction": {
+  "total_successfully_extracted": 194,
+  "total_failed": 0,
+  "success_rate_percent": 100.0
+ },
+ "classification": {
+  "relevant": 176,
+  "needs_review": 16,
+  "excluded": 2,
+  "needs_review_findings": 75
+ },
+ "per_area_breakdown": {
+  "official_area_hub_membership": {
+   "area/menteng-kecamatan-menteng": 6,
+   "area/bendungan-hilir-kecamatan-tanah-abang": 4,
+   "area/senayan-kecamatan-kebayoran-baru": 3,
+   "area/kebon-sirih-kecamatan-menteng": 3
+  },
+  "admin_city_derived_from_address": {
+   "unknown/not stated": 143,
+   "Jakarta Pusat": 24,
+   "Jakarta Selatan": 22,
+   "Jakarta Barat": 5
+  },
+  "kecamatan_district_derived": {
+   "unknown/not stated": 163,
+   "Kecamatan Menteng": 9,
+   "Kecamatan Tanah Abang": 9,
+   "Kecamatan Kebayoran Baru": 5,
+   "Kecamatan Setiabudi": 4,
+   "Kecamatan Taman Sari": 1,
+   "Kecamatan Tj. Priok": 1,
+   "Kecamatan Palmerah": 1,
+   "Kecamatan Senen": 1
+  },
+  "category_and_attribute_hub_membership": {
+   "coffee-shops": 104,
+   "cafes": 74,
+   "hours/open-7-days": 60,
+   "hours/open-late": 60,
+   "hours/open-sunday": 60,
+   "tea-houses": 16,
+   "near/bundaran-hi-bank-jakarta": 13,
+   "near/de-gosbaster-978926": 12,
+   "near/bni-city": 11,
+   "near/dukuh-atas-bni": 11,
+   "best": 10,
+   "near/karet": 10,
+   "dietary/halal": 9,
+   "near/rubanah-underground-hub": 7,
+   "dietary/vegetarian": 6,
+   "near/blok-r": 6,
+   "near/blok-r-261807": 6,
+   "near/latar-art-space": 6,
+   "coffee/wifi": 5,
+   "near/blok-l-261794": 4,
+   "near/blok-l": 3,
+   "near/blok-m": 3,
+   "near/blok-m-bca": 3,
+   "near/blok-k-261810": 2,
+   "near/blok-k-951797": 2,
+   "near/blok-n": 2
+  },
+  "venues_with_no_area_tag": 178
+ },
+ "validation": {
+  "findings_by_code": {
+   "missing_metadata": 63,
+   "invalid_social_url": 1
+  },
+  "findings_by_severity": {
+   "low": 63,
+   "medium": 1
+  },
+  "records_with_any_finding": 63,
+  "distribution_mismatches": 0,
+  "records_with_unavailable_address": 63,
+  "records_with_unavailable_rating": 158
+ },
+ "field_completeness": {
+  "identity.name": {
+   "populated": 194,
+   "total": 194,
+   "percent": 100.0
+  },
+  "identity.brand_name": {
+   "populated": 42,
+   "total": 194,
+   "percent": 21.6
+  },
+  "identity.branch_name": {
+   "populated": 0,
+   "total": 194,
+   "percent": 0.0
+  },
+  "identity.venue_type": {
+   "populated": 194,
+   "total": 194,
+   "percent": 100.0
+  },
+  "identity.specialty_coffee": {
+   "populated": 194,
+   "total": 194,
+   "percent": 100.0
+  },
+  "identity.chain": {
+   "populated": 42,
+   "total": 194,
+   "percent": 21.6
+  },
+  "identity.description": {
+   "populated": 194,
+   "total": 194,
+   "percent": 100.0
+  },
+  "location.district": {
+   "populated": 31,
+   "total": 194,
+   "percent": 16.0
+  },
+  "location.neighborhood": {
+   "populated": 29,
+   "total": 194,
+   "percent": 14.9
+  },
+  "location.address": {
+   "populated": 131,
+   "total": 194,
+   "percent": 67.5
+  },
+  "location.postal_code": {
+   "populated": 109,
+   "total": 194,
+   "percent": 56.2
+  },
+  "location.latitude": {
+   "populated": 194,
+   "total": 194,
+   "percent": 100.0
+  },
+  "location.longitude": {
+   "populated": 194,
+   "total": 194,
+   "percent": 100.0
+  },
+  "location.nearest_landmark": {
+   "populated": 29,
+   "total": 194,
+   "percent": 14.9
+  },
+  "location.landmark_distance_m": {
+   "populated": 29,
+   "total": 194,
+   "percent": 14.9
+  },
+  "location.walking_time_minutes": {
+   "populated": 29,
+   "total": 194,
+   "percent": 14.9
+  },
+  "contact.phone": {
+   "populated": 114,
+   "total": 194,
+   "percent": 58.8
+  },
+  "contact.website": {
+   "populated": 88,
+   "total": 194,
+   "percent": 45.4
+  },
+  "contact.instagram": {
+   "populated": 54,
+   "total": 194,
+   "percent": 27.8
+  },
+  "contact.facebook": {
+   "populated": 15,
+   "total": 194,
+   "percent": 7.7
+  },
+  "contact.whatsapp": {
+   "populated": 2,
+   "total": 194,
+   "percent": 1.0
+  },
+  "contact.email": {
+   "populated": 0,
+   "total": 194,
+   "percent": 0.0
+  },
+  "rating.average": {
+   "populated": 36,
+   "total": 194,
+   "percent": 18.6
+  },
+  "rating.review_count": {
+   "populated": 36,
+   "total": 194,
+   "percent": 18.6
+  },
+  "rating.distribution.5": {
+   "populated": 36,
+   "total": 194,
+   "percent": 18.6
+  },
+  "rating.percentile": {
+   "populated": 34,
+   "total": 194,
+   "percent": 17.5
+  },
+  "coffee_profile.features": {
+   "populated": 141,
+   "total": 194,
+   "percent": 72.7
+  },
+  "amenities": {
+   "populated": 141,
+   "total": 194,
+   "percent": 72.7
+  },
+  "opening_hours": {
+   "populated": 114,
+   "total": 194,
+   "percent": 58.8
+  },
+  "customer_insights.themes": {
+   "populated": 22,
+   "total": 194,
+   "percent": 11.3
+  },
+  "customer_insights.busiest_day": {
+   "populated": 33,
+   "total": 194,
+   "percent": 17.0
+  },
+  "customer_insights.popular_times": {
+   "populated": 33,
+   "total": 194,
+   "percent": 17.0
+  },
+  "geographic_context.nearby_landmarks": {
+   "populated": 29,
+   "total": 194,
+   "percent": 14.9
+  },
+  "geographic_context.similar_venues": {
+   "populated": 146,
+   "total": 194,
+   "percent": 75.3
+  }
+ },
+ "duplicate_count": 0,
+ "duplicate_events": 17,
+ "extraction_duration": {
+  "per_phase_seconds": {
+   "discover": 216.9,
+   "extract": 535.9
+  },
+  "total_seconds": 752.8,
+  "total_human": "12m 32s",
+  "note": "cumulative over all non-idle runs recorded in state.db, including resume/interrupt tests; see runs for the per-run ledger",
+  "runs": [
+   {
+    "phase": "discover",
+    "started": "2026-11-23T02:04:42+07:00",
+    "finished": "2026-11-23T02:05:56+07:00",
+    "seconds": 74.0,
+    "parsed": null,
+    "failed": null,
+    "interrupted": null
+   },
+   {
+    "phase": "discover",
+    "started": "2026-11-23T02:06:33+07:00",
+    "finished": "2026-11-23T02:07:43+07:00",
+    "seconds": 70.0,
+    "parsed": null,
+    "failed": null,
+    "interrupted": null
+   },
+   {
+    "phase": "discover",
+    "started": "2026-11-23T02:08:05+07:00",
+    "finished": "2026-11-23T02:09:18+07:00",
+    "seconds": 72.9,
+    "parsed": null,
+    "failed": null,
+    "interrupted": null
+   },
+   {
+    "phase": "extract",
+    "started": "2026-11-23T02:09:24+07:00",
+    "finished": "2026-11-23T02:17:09+07:00",
+    "seconds": 464.5,
+    "parsed": 194,
+    "failed": 0,
+    "interrupted": false
+   },
+   {
+    "phase": "extract",
+    "started": "2026-11-23T02:32:13+07:00",
+    "finished": "2026-11-23T02:32:16+07:00",
+    "seconds": 3.1,
+    "parsed": 1,
+    "failed": 0,
+    "interrupted": false
+   },
+   {
+    "phase": "extract",
+    "started": "2026-11-23T02:42:38+07:00",
+    "finished": "2026-11-23T02:43:05+07:00",
+    "seconds": 27.1,
+    "parsed": 10,
+    "failed": 0,
+    "interrupted": false
+   },
+   {
+    "phase": "extract",
+    "started": "2026-11-23T02:43:27+07:00",
+    "finished": "2026-11-23T02:43:46+07:00",
+    "seconds": 19.8,
+    "parsed": 8,
+    "failed": 0,
+    "interrupted": false
+   },
+   {
+    "phase": "extract",
+    "started": "2026-11-23T02:44:00+07:00",
+    "finished": "2026-11-23T02:44:06+07:00",
+    "seconds": 6.0,
+    "parsed": 2,
+    "failed": 0,
+    "interrupted": true
+   },
+   {
+    "phase": "extract",
+    "started": "2026-11-23T02:44:10+07:00",
+    "finished": "2026-11-23T02:44:26+07:00",
+    "seconds": 15.4,
+    "parsed": 6,
+    "failed": 0,
+    "interrupted": false
+   }
+  ]
+ },
+ "outputs": {
+  "normalized": "data/normalized/jakarta-coffee-shops.json",
+  "raw_profiles": 194
+ }
+}
