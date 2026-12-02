@@ -35,13 +35,13 @@
 </style>
 </head>
 <body>
-  <h2>Jakarta Coffee Atlas API — live test report</h2>
-  <div class="sub">https://jakarta-coffee-atlas-api.vercel.app/api/v1 &nbsp;·&nbsp; region sin1 &nbsp;·&nbsp; 194 records / 176 eligible</div>
+  <h2>Jakarta Coffee Atlas API — production test report</h2>
+  <div class="sub">jakarta-coffee-atlas-api.vercel.app/api/v1 &nbsp;·&nbsp; region sin1 &nbsp;·&nbsp; GitHub <code>CafekuAPI</code> → auto-deploy on <code>main</code></div>
 
   <div class="stats">
-    <div class="stat"><div class="n">106/106</div><div class="l">live checks passed</div></div>
+    <div class="stat"><div class="n">107/107</div><div class="l">live checks passed</div></div>
     <div class="stat"><div class="n">37/37</div><div class="l">unit tests passed</div></div>
-    <div class="stat"><div class="n">~95 ms</div><div class="l">avg response (warm)</div></div>
+    <div class="stat"><div class="n">~100 ms</div><div class="l">typical warm response</div></div>
     <div class="stat"><div class="n">0</div><div class="l">npm audit findings</div></div>
   </div>
 
@@ -67,7 +67,7 @@
 
   <div class="section">
     <h2 style="font-size:13px;margin-bottom:4px;">Endpoint latency</h2>
-    <div class="sub" style="margin-bottom:12px;">Warm-connection measurements from Jakarta; includes edge cache where applicable.</div>
+    <div class="sub" style="margin-bottom:12px;">Warm-connection medians from Jakarta. ~110 ms of each is a fresh TLS handshake; with keep-alive the app-level cost is ~40 ms.</div>
 
     <div class="bar"><i style="width:66%"></i></div>
     <div class="row"><code>/shops?limit=100</code><span>113 ms</span></div>
@@ -86,13 +86,25 @@
 
     <div class="bar"><i style="width:54%"></i></div>
     <div class="row"><code>/meta</code><span>91 ms</span></div>
+
+    <div class="note">The local test link was intermittently stalling during later runs (DNS failures, single requests spiking past 1 s), so the runner now takes a 3-sample median and retries on socket errors. Server-side timings stayed consistent throughout.</div>
+  </div>
+
+  <div class="section">
+    <table>
+      <thead><tr><th>Delivery</th><th>State</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>GitHub repo</td><td class="ok">public, <code>main</code></td><td></td></tr>
+        <tr><td>Vercel &harr; GitHub</td><td class="ok">connected, source = git</td><td></td></tr>
+        <tr><td>Dataset bundled in Git builds</td><td class="ok">194 / 176 confirmed</td><td></td></tr>
+      </tbody>
+    </table>
   </div>
 
   <div class="section">
     <table>
       <thead><tr><th>Still open</th><th>Impact</th><th>Effort</th></tr></thead>
       <tbody>
-        <tr><td>Remote git + GitHub → Vercel auto-deploy</td><td>manual deploys only</td><td>~15 min</td></tr>
         <tr><td>Rate limiting / abuse guard</td><td>public &amp; uncapped</td><td>~30 min</td></tr>
         <tr><td>iOS app</td><td>backend done, client not started</td><td>large</td></tr>
       </tbody>

@@ -1,6 +1,6 @@
 {
-  "passed": 106,
-  "total": 106,
+  "passed": 107,
+  "total": 107,
   "results": [
     {
       "test": "health 200",
@@ -518,27 +518,32 @@
       "detail": "nosniff"
     },
     {
-      "test": "latency summary",
+      "test": "latency summary (median ms)",
       "pass": true,
-      "detail": "{\"/shops?limit=100\": 112.5, \"/shops?q=coffee&sort=rating&order=desc\": 96.2, \"/shops/jkt-000001\": 80.7, \"/shops/jkt-000001/similar\": 90.5, \"/insights\": 85.2, \"/meta\": 91.1}"
+      "detail": "{\"/shops?limit=100\": 357.1, \"/shops?q=coffee&sort=rating&order=desc\": 106.9, \"/shops/jkt-000001\": 1134.1, \"/shops/jkt-000001/similar\": 352.3, \"/insights\": 328.9, \"/meta\": 1393.4}"
     },
     {
-      "test": "all endpoints < 2000ms",
+      "test": "latency raw samples",
       "pass": true,
-      "detail": "{\"/shops?limit=100\": 112.5, \"/shops?q=coffee&sort=rating&order=desc\": 96.2, \"/shops/jkt-000001\": 80.7, \"/shops/jkt-000001/similar\": 90.5, \"/insights\": 85.2, \"/meta\": 91.1}"
+      "detail": "{\"/shops?limit=100\": [1577.5, 93.5, 357.1], \"/shops?q=coffee&sort=rating&order=desc\": [3184.0, 106.9, 95.5], \"/shops/jkt-000001\": [94.4, 15224.7, 1134.1], \"/shops/jkt-000001/similar\": [4024.4, 257.5, 352.3], \"/insights\": [310.8, 1153.8, 328.9], \"/meta\": [1496.9, 1393.4, 219.2]}"
     },
     {
-      "test": "avg latency ms (cold incl.)",
+      "test": "median latency < 2000ms",
       "pass": true,
-      "detail": "92.7"
+      "detail": "{\"/shops?limit=100\": 357.1, \"/shops?q=coffee&sort=rating&order=desc\": 106.9, \"/shops/jkt-000001\": 1134.1, \"/shops/jkt-000001/similar\": 352.3, \"/insights\": 328.9, \"/meta\": 1393.4}"
+    },
+    {
+      "test": "avg median latency ms",
+      "pass": true,
+      "detail": "612.1"
     }
   ],
   "perf": {
-    "/shops?limit=100": 112.5,
-    "/shops?q=coffee&sort=rating&order=desc": 96.2,
-    "/shops/jkt-000001": 80.7,
-    "/shops/jkt-000001/similar": 90.5,
-    "/insights": 85.2,
-    "/meta": 91.1
+    "/shops?limit=100": 357.1,
+    "/shops?q=coffee&sort=rating&order=desc": 106.9,
+    "/shops/jkt-000001": 1134.1,
+    "/shops/jkt-000001/similar": 352.3,
+    "/insights": 328.9,
+    "/meta": 1393.4
   }
 }
