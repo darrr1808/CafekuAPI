@@ -80,3 +80,10 @@ Fields the source never provides stay `null`/`[]`: `priceRange`, `signature_drin
 
 `docs/GATE1-recon.md` — robots/ToS findings, method comparison, hub inventory, sample extracts.
 `docs/recon/` — cached recon artifacts; `recon/` — the throwaway probe scripts used for Gate 1.
+
+## Backend REST API & Documentation
+
+- **Live Base URL:** `https://jakarta-coffee-atlas-api.vercel.app/api/v1`
+- **API Reference:** [`docs/API.md`](docs/API.md)
+- **OpenAPI 3.1 Spec:** [`backend/openapi.yaml`](backend/openapi.yaml)
+- **Backend Setup & Tests:** [`backend/README.md`](backend/README.md)

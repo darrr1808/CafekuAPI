@@ -9,6 +9,7 @@ import {
 import { errorHandler } from "./middleware/error-handler.js";
 import { notFoundHandler } from "./middleware/not-found.js";
 import { requestLogger } from "./middleware/request-logger.js";
+import { createDocsHandlers } from "./routes/docs.routes.js";
 import { createHealthRouter } from "./routes/health.routes.js";
 import { createInsightsRouter } from "./routes/insights.routes.js";
 import { createMetaRouter } from "./routes/meta.routes.js";
@@ -41,19 +42,26 @@ export function createApp(options: CreateAppOptions = {}): Express {
     next();
   });
 
-  // Enable CORS only for explicitly configured origins (native iOS clients do not need unrestricted CORS)
+  // CORS: `CORS_ORIGINS=*` allows any origin (public read-only API, no credentials);
+  // otherwise only the explicitly listed origins are allowed. Empty = CORS disabled.
   if (config.corsOrigins.length > 0) {
+    const allowAnyOrigin = config.corsOrigins.includes("*");
     app.use(
       cors({
-        origin: config.corsOrigins,
-        methods: ["GET", "HEAD", "OPTIONS"]
+        origin: allowAnyOrigin ? "*" : config.corsOrigins,
+        methods: ["GET", "HEAD", "OPTIONS"],
+        maxAge: 86400
       })
     );
   }
 
   app.use(requestLogger(config.logRequests));
 
+  const docs = createDocsHandlers(config);
+  app.use("/", docs.rootRouter);
+
   const apiV1 = express.Router();
+  apiV1.use("/", docs.v1Router);
   apiV1.use("/health", createHealthRouter());
   apiV1.use("/meta", createMetaRouter(datasetProvider, config));
   apiV1.use("/shops", createShopsRouter(datasetProvider, config));

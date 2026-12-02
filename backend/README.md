@@ -84,7 +84,11 @@ Verify the live deployment:
 
 ## API Reference
 
-**Production Base URL:** `https://jakarta-coffee-atlas-api.vercel.app/api/v1`
+**Production Base URL:** `https://jakarta-coffee-atlas-api.vercel.app/api/v1`  
+**Interactive Docs (Scalar):** `https://jakarta-coffee-atlas-api.vercel.app/docs`  
+**OpenAPI 3.1 JSON:** `https://jakarta-coffee-atlas-api.vercel.app/api/v1/openapi.json`  
+**OpenAPI 3.1 YAML:** [`openapi.yaml`](./openapi.yaml)  
+**Canonical Markdown Reference:** [`../docs/API.md`](../docs/API.md)
 
 ### 1. Health Check
 

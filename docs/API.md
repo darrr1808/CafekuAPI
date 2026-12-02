@@ -2,8 +2,10 @@
 
 **Status:** Implemented and deployed
 **Base URL (production):** `https://jakarta-coffee-atlas-api.vercel.app/api/v1`
+**Interactive Docs:** `https://jakarta-coffee-atlas-api.vercel.app/docs`
+**OpenAPI 3.1 Spec:** `https://jakarta-coffee-atlas-api.vercel.app/api/v1/openapi.json` (source: [`backend/openapi.yaml`](../backend/openapi.yaml))
 **Base URL (local):** `http://localhost:3000/api/v1`
-**Runtime:** Node.js + Express 5 + TypeScript on Vercel serverless (`sin1`)
+**Runtime:** Node.js + Express 5 + TypeScript on Vercel serverless (`iad1`)
 **Data source:** `data/normalized/jakarta-coffee-shops.json` (static JSON, read-only, no database)
 
 > This document supersedes the earlier draft that proposed unversioned paths such as
