@@ -18,10 +18,16 @@ def call(path, method="GET", headers=None):
         with urllib.request.urlopen(req, timeout=30) as r:
             body = r.read()
             elapsed = (time.perf_counter() - t0) * 1000
+            parsed = None
+            if body:
+                try:
+                    parsed = json.loads(body)
+                except Exception:
+                    parsed = {"_text": body.decode("utf-8", "replace")[:200]}
             return {
                 "status": r.status,
                 "headers": {k.lower(): v for k, v in r.headers.items()},
-                "json": json.loads(body) if body else None,
+                "json": parsed,
                 "ms": round(elapsed, 1),
             }
     except urllib.error.HTTPError as e:
@@ -243,8 +249,22 @@ r = call("/health", method="HEAD")
 check("HEAD /health", r["status"] == 200, str(r["status"]))
 
 # ---------- 14. CORS ----------
-r = call("/shops?limit=1", headers={"Origin": "https://evil.example.com"})
-check("CORS disabled by default", "access-control-allow-origin" not in r["headers"], str(r["headers"].get("access-control-allow-origin")))
+r = call("/shops?limit=1", headers={"Origin": "https://any-web-client.example.com"})
+check("CORS wildcard active", r["headers"].get("access-control-allow-origin") == "*", str(r["headers"].get("access-control-allow-origin")))
+check("CORS no credentials", r["headers"].get("access-control-allow-credentials") is None, "absent")
+r = call("/shops", method="OPTIONS", headers={"Origin": "https://x.example", "Access-Control-Request-Method": "GET"})
+check("CORS preflight 204", r["status"] == 204, str(r["status"]))
+check("CORS preflight methods", "GET" in r["headers"].get("access-control-allow-methods", ""), str(r["headers"].get("access-control-allow-methods")))
+
+# ---------- 14b. Docs / OpenAPI ----------
+r = call("/docs")
+check("docs html 200", r["status"] == 200 and "text/html" in r["headers"].get("content-type", ""), str(r["status"]))
+r = call("/openapi.json")
+spec = r["json"] or {}
+check("openapi 200", r["status"] == 200, str(r["status"]))
+check("openapi version 3", str(spec.get("openapi", "")).startswith("3."), str(spec.get("openapi")))
+check("openapi paths", set((spec.get("paths") or {})) >= {"/health", "/meta", "/shops", "/shops/{id}", "/shops/{id}/similar", "/insights"}, str(sorted((spec.get("paths") or {}))))
+check("openapi servers", any("jakarta-coffee-atlas-api" in (s.get("url") or "") for s in spec.get("servers", [])), str(spec.get("servers")))
 
 # ---------- 15. Security headers ----------
 r = call("/meta")

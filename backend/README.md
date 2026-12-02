@@ -36,7 +36,7 @@ All environment variables are optional (see `.env.example`):
 | `PORT` | `3000` | Port for local server (`npm run dev` / `npm start`) |
 | `DATASET_PATH` | Auto-resolved (`../data/normalized/jakarta-coffee-shops.json`) | Explicit path override for the static JSON dataset |
 | `INCLUDE_NEEDS_REVIEW` | `false` | If `true`, allows `relevant` records with `verification_status: "needs_review"` |
-| `CORS_ORIGINS` | _(empty — disabled)_ | Comma-separated allowlist of browser origins (native iOS clients do not require CORS) |
+| `CORS_ORIGINS` | `*` (production) | Comma-separated browser origin allow list, or `*` for any origin. Empty = CORS disabled. Wildcard is safe here: read-only, no auth, no credentials (`Access-Control-Allow-Credentials` is never sent). |
 | `CACHE_SHORT_SECONDS` | `300` | `max-age` for `/meta` and `/shops` |
 | `CACHE_LONG_SECONDS` | `3600` | `max-age` for `/shops/:id`, `/shops/:id/similar`, and `/insights` |
 | `LOG_REQUESTS` | `true` (`false` in tests) | Enable HTTP request duration logging |

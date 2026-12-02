@@ -1,6 +1,6 @@
 {
-  "passed": 98,
-  "total": 98,
+  "passed": 106,
+  "total": 106,
   "results": [
     {
       "test": "health 200",
@@ -463,9 +463,49 @@
       "detail": "200"
     },
     {
-      "test": "CORS disabled by default",
+      "test": "CORS wildcard active",
       "pass": true,
-      "detail": "None"
+      "detail": "*"
+    },
+    {
+      "test": "CORS no credentials",
+      "pass": true,
+      "detail": "absent"
+    },
+    {
+      "test": "CORS preflight 204",
+      "pass": true,
+      "detail": "204"
+    },
+    {
+      "test": "CORS preflight methods",
+      "pass": true,
+      "detail": "GET,HEAD,OPTIONS"
+    },
+    {
+      "test": "docs html 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "openapi 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "test": "openapi version 3",
+      "pass": true,
+      "detail": "3.1.0"
+    },
+    {
+      "test": "openapi paths",
+      "pass": true,
+      "detail": "['/health', '/insights', '/meta', '/shops', '/shops/{id}', '/shops/{id}/similar']"
+    },
+    {
+      "test": "openapi servers",
+      "pass": true,
+      "detail": "[{'url': 'https://jakarta-coffee-atlas-api.vercel.app/api/v1', 'description': 'Production (Vercel)'}, {'url': 'http://localhost:3000/api/v1', 'description': 'Local development'}]"
     },
     {
       "test": "no x-powered-by",
@@ -480,25 +520,25 @@
     {
       "test": "latency summary",
       "pass": true,
-      "detail": "{\"/shops?limit=100\": 155.6, \"/shops?q=coffee&sort=rating&order=desc\": 187.6, \"/shops/jkt-000001\": 176.1, \"/shops/jkt-000001/similar\": 144.9, \"/insights\": 168.3, \"/meta\": 155.1}"
+      "detail": "{\"/shops?limit=100\": 112.5, \"/shops?q=coffee&sort=rating&order=desc\": 96.2, \"/shops/jkt-000001\": 80.7, \"/shops/jkt-000001/similar\": 90.5, \"/insights\": 85.2, \"/meta\": 91.1}"
     },
     {
       "test": "all endpoints < 2000ms",
       "pass": true,
-      "detail": "{\"/shops?limit=100\": 155.6, \"/shops?q=coffee&sort=rating&order=desc\": 187.6, \"/shops/jkt-000001\": 176.1, \"/shops/jkt-000001/similar\": 144.9, \"/insights\": 168.3, \"/meta\": 155.1}"
+      "detail": "{\"/shops?limit=100\": 112.5, \"/shops?q=coffee&sort=rating&order=desc\": 96.2, \"/shops/jkt-000001\": 80.7, \"/shops/jkt-000001/similar\": 90.5, \"/insights\": 85.2, \"/meta\": 91.1}"
     },
     {
       "test": "avg latency ms (cold incl.)",
       "pass": true,
-      "detail": "164.6"
+      "detail": "92.7"
     }
   ],
   "perf": {
-    "/shops?limit=100": 155.6,
-    "/shops?q=coffee&sort=rating&order=desc": 187.6,
-    "/shops/jkt-000001": 176.1,
-    "/shops/jkt-000001/similar": 144.9,
-    "/insights": 168.3,
-    "/meta": 155.1
+    "/shops?limit=100": 112.5,
+    "/shops?q=coffee&sort=rating&order=desc": 96.2,
+    "/shops/jkt-000001": 80.7,
+    "/shops/jkt-000001/similar": 90.5,
+    "/insights": 85.2,
+    "/meta": 91.1
   }
 }

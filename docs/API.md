@@ -36,9 +36,34 @@
 | GET | `/shops/:id` | Full public venue profile | 3600s |
 | GET | `/shops/:id/similar` | Resolved similar venues | 3600s |
 | GET | `/insights` | Aggregate statistics | 3600s |
+| GET | `/docs` | Interactive HTML API reference | 300s |
+| GET | `/openapi.json` | OpenAPI 3 document | 300s |
+
+`/docs` and `/openapi.json` are served both at the root and under `/api/v1`. The root path `/`
+redirects (302) to `/docs`.
 
 Only `GET`, `HEAD`, and `OPTIONS` are meaningful. Any other method on a known path returns
 `404 ROUTE_NOT_FOUND` (there is no `405` in this contract).
+
+---
+
+## 2.1 CORS
+
+CORS is **enabled with a wildcard** in production (`CORS_ORIGINS=*`), so any browser origin can
+read responses. This is safe here because the API is entirely read-only, requires no
+authentication, and accepts no cookies or credentials — `Access-Control-Allow-Credentials` is
+never sent, so a wildcard cannot be used to attach a user's session.
+
+```
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET,HEAD,OPTIONS
+Access-Control-Max-Age: 86400
+```
+
+Preflight `OPTIONS` requests return `204`. To restrict CORS to specific origins instead, set
+`CORS_ORIGINS` to a comma-separated allow list (e.g.
+`https://app.example.com,http://localhost:3000`); setting it to an empty value disables CORS
+entirely, which is what a native-only client would want.
 
 ---
 
