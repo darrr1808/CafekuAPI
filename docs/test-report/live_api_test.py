@@ -1,9 +1,20 @@
 """Comprehensive live smoke test against the deployed Jakarta Coffee Atlas API."""
 import json
+import socket
 import time
 import urllib.request
 import urllib.error
 import urllib.parse
+
+# Force IPv4: on this host urllib stalls on AAAA lookups while curl falls back to IPv4.
+_orig_getaddrinfo = socket.getaddrinfo
+
+
+def _ipv4_getaddrinfo(host, port, family=0, type=0, proto=0, flags=0):
+    return _orig_getaddrinfo(host, port, socket.AF_INET, type, proto, flags)
+
+
+socket.getaddrinfo = _ipv4_getaddrinfo
 
 BASE = "https://jakarta-coffee-atlas-api.vercel.app/api/v1"
 results = []
