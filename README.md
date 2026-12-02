@@ -3,6 +3,13 @@
 Resumable, area-first extractor for `https://worldcafemap.com/en/indonesia/jakarta`.
 Runs on Python 3.12 (`.venv`), Scrapling `Fetcher` (HTTP with TLS impersonation), BeautifulSoup, sqlite3.
 
+**Live API:** <https://jakarta-coffee-atlas-api.vercel.app/docs> ·
+[OpenAPI](https://jakarta-coffee-atlas-api.vercel.app/openapi.json) ·
+[API contract](docs/API.md) · [iOS integration notes](docs/IOS-INTEGRATION.md)
+
+The `backend/` directory holds a read-only Node.js + Express + TypeScript REST API that serves the
+normalized dataset on `/api/v1` (deployed on Vercel). See [`backend/README.md`](backend/README.md).
+
 ## Output layout
 
 ```
