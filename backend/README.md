@@ -64,15 +64,28 @@ The repository root (`C:\Users\darre\jakarta-coffee-atlas`) is linked to the Ver
 - **Function Region:** `sin1` (Singapore) — closest to Jakarta; ~40% lower TTFB than `iad1`
 - **Node Version:** `26.x`
 - **Include source files outside of the Root Directory:** enabled (`sourceFilesOutsideRootDirectory: true`)
+- **Git Repository:** `darrr1808/CafekuAPI` (GitHub), production branch `main`, auto-deploy on push enabled
 - **Ignore rules:** root `.vercelignore` excludes `.venv/`, `data/raw/`, `data/reports/`, `data/state.db`, `docs/`, `pipeline/`, `recon/`, `backend/node_modules/`, `backend/dist/`, and `backend/tests/`
 - **Function bundling:** `backend/vercel.json` includes `../data/normalized/jakarta-coffee-shops.json` in `api/index.ts`
 
-To deploy updates from the repo root:
+Deploys happen automatically on push to `main`:
+
+```bash
+git push origin main          # Vercel builds from the Git clone
+```
+
+Pull requests produce preview deployments (which sit behind Vercel Deployment Protection).
+
+For a one-off deploy straight from the working tree, bypassing Git:
 
 ```bash
 cd C:\Users\darre\jakarta-coffee-atlas
 vercel deploy --prod
 ```
+
+> Because the Root Directory is `backend` and the dataset lives in `../data`, the project relies on
+> **"Include source files outside of the Root Directory"**. If you ever change the Root Directory or
+> move the dataset, the function will fail with `503 DATASET_UNAVAILABLE`.
 
 Verify the live deployment:
 - `GET https://jakarta-coffee-atlas-api.vercel.app/api/v1/health`
